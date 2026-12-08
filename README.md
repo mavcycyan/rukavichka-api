@@ -15,5 +15,8 @@ Production: fill in `.production.env` or set the same variables in the environme
 ```
 src/config/      env files, database connection
 src/common/      response format, errors
+src/access/      global guard: a route without an access decorator answers 403
+src/auth/        login, JWT
+src/users/       users
 src/<name>/      one module per resource
 ```

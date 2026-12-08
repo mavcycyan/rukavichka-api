@@ -15,6 +15,7 @@ async function start() {
     const config = new DocumentBuilder()
       .setTitle('Рукавичка API')
       .setVersion('1.0.0')
+      .addBearerAuth()
       .build();
     SwaggerModule.setup(
       '/api/docs',

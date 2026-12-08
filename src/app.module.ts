@@ -1,8 +1,11 @@
 import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { SequelizeModule } from '@nestjs/sequelize';
+import { AccessModule } from './access/access.module.js';
+import { AuthModule } from './auth/auth.module.js';
 import { databaseOptions } from './config/database.js';
 import { envFilePath } from './config/env.js';
+import { UsersModule } from './users/users.module.js';
 
 @Module({
   imports: [
@@ -16,6 +19,9 @@ import { envFilePath } from './config/env.js';
         synchronize: true,
       }),
     }),
+    AccessModule,
+    AuthModule,
+    UsersModule,
     // nodenest:modules
   ],
 })
