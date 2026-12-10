@@ -1,11 +1,14 @@
 import { Module } from '@nestjs/common';
 import { SequelizeModule } from '@nestjs/sequelize';
+import { SalaryHistory } from './salary-history.model.js';
+import { UsersController } from './users.controller.js';
 import { User } from './users.model.js';
 import { UsersService } from './users.service.js';
 
 @Module({
+  controllers: [UsersController],
   providers: [UsersService],
-  imports: [SequelizeModule.forFeature([User])],
+  imports: [SequelizeModule.forFeature([User, SalaryHistory])],
   exports: [UsersService],
 })
 export class UsersModule {}

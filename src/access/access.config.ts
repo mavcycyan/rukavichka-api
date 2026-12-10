@@ -1,0 +1,49 @@
+import type { AccessConfig } from './policy.js';
+
+// The only place where role names are written.
+//
+// rules: { resource: { action: [who, ...] } }
+//   who:   'role'         this role, all records
+//          'role:scope'   this role, a part of the records. What a scope means is written in the service
+//          '*'            any logged in user ('*:scope' works too)
+//
+// Denied by default: no rule means only superRole gets in.
+
+export const accessConfig: AccessConfig = {
+  // passes every check
+  superRole: 'root',
+
+  // role -> role_id
+  roles: {
+    root: 1,
+    director: 2,
+    trainer: 3,
+    student: 4,
+    accountant: 5,
+    staff: 6,
+  },
+
+  // what the code asks about a role instead of its name
+  kinds: {
+    student: ['student'],
+    personnel: ['director', 'trainer', 'accountant', 'staff'],
+    mustLogIn: ['root', 'director', 'trainer', 'accountant'],
+    neverLogsIn: ['staff'],
+  },
+
+  // self: the own record; students: users of the kind "student";
+  // members: students and personnel; salary: only the salary of personnel
+  scopes: ['self', 'students', 'members', 'salary'],
+
+  rules: {
+    user: {
+      list: ['director', 'accountant:students'],
+      read: ['director', 'accountant:members', 'student:self'],
+      create: ['director'],
+      update: ['director', 'accountant:salary'],
+      notes: ['director'],
+      activity: ['director'],
+    },
+    // nodenest:rules
+  },
+};

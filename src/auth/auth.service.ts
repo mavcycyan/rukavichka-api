@@ -31,7 +31,12 @@ export class AuthService {
     }
     const payload: JwtPayload = { sub: user.id, ver: user.token_version };
     return {
-      user: { id: user.id, name: user.name, login: user.login },
+      user: {
+        id: user.id,
+        name: user.name,
+        login: user.login,
+        role_id: user.role_id,
+      },
       token: this.jwtService.sign(payload),
     };
   }
@@ -52,6 +57,6 @@ export class AuthService {
     if (!user?.canLogIn || user.token_version !== payload.ver) {
       return null;
     }
-    return { id: user.id };
+    return { id: user.id, role_id: user.role_id };
   }
 }

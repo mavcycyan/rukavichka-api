@@ -1,5 +1,7 @@
 import { ApiHideProperty, ApiProperty } from '@nestjs/swagger';
-import { Column, DataType, Model, Table } from 'sequelize-typescript';
+import { Column, DataType, HasMany, Model, Table } from 'sequelize-typescript';
+import { policy } from '../access/project-policy.js';
+import { SalaryHistory } from './salary-history.model.js';
 
 // Column names are the names of the API fields
 @Table({ tableName: 'users', timestamps: false })
@@ -25,6 +27,10 @@ export class User extends Model<User, Partial<User>> {
   @ApiHideProperty()
   @Column({ type: DataType.INTEGER, allowNull: false, defaultValue: 0 })
   token_version: number;
+
+  @ApiProperty({ example: 4, enum: policy.roleIds })
+  @Column({ type: DataType.SMALLINT, allowNull: false })
+  role_id: number;
 
   @ApiProperty({ example: '2010-05-20' })
   @Column({ type: DataType.DATEONLY, allowNull: true })
@@ -99,8 +105,12 @@ export class User extends Model<User, Partial<User>> {
   @Column({ type: DataType.DATEONLY, allowNull: true })
   leave_renewed_at: string | null;
 
+  @ApiProperty({ type: () => [SalaryHistory] })
+  @HasMany(() => SalaryHistory, { onDelete: 'CASCADE' })
+  salary_history?: SalaryHistory[];
+
   get canLogIn(): boolean {
-    return this.inactive === 0;
+    return this.inactive === 0 && !policy.is('neverLogsIn', this.role_id);
   }
 
   // Internal fields stay inside, empty fields are '' as the front end expects
@@ -113,6 +123,8 @@ export class User extends Model<User, Partial<User>> {
       birthday: user.birthday ?? '',
       start_date: user.start_date ?? '',
       leave_renewed_at: user.leave_renewed_at ?? '',
+      // nested models are plain here, their own toJSON is not called
+      salary_history: this.salary_history?.map((item) => item.toJSON()),
     };
   }
 }

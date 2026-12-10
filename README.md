@@ -15,8 +15,13 @@ Production: fill in `.production.env` or set the same variables in the environme
 ```
 src/config/      env files, database connection
 src/common/      response format, errors
-src/access/      global guard: a route without an access decorator answers 403
+src/access/      roles and rules (access.config.ts), the guard and decorators
 src/auth/        login, JWT
-src/users/       users
+src/users/       users, salary history
 src/<name>/      one module per resource
 ```
+
+## Access
+
+Code checks an action on a resource (`@Access('user', 'update')`), never a role name.
+Roles and rules are in `src/access/access.config.ts`. A route without an access decorator answers 403.

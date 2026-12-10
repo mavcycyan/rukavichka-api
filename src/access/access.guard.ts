@@ -8,8 +8,10 @@ import {
 import { Reflector } from '@nestjs/core';
 import { AuthService } from '../auth/auth.service.js';
 import { ACCESS_KEY, type AccessRule } from './access.decorators.js';
+import { AccessContext } from './policy.js';
+import { policy } from './project-policy.js';
 
-// Global: runs on every route and finds the user by the token
+// Global: runs on every route, finds the user by the token and checks the route's rule
 @Injectable()
 export class AccessGuard implements CanActivate {
   constructor(
@@ -36,6 +38,20 @@ export class AccessGuard implements CanActivate {
     if (!req.user) {
       throw new UnauthorizedException();
     }
+    if (rule.type === 'loggedIn') {
+      return true;
+    }
+
+    const access = AccessContext.create(
+      policy,
+      req.user,
+      rule.resource,
+      rule.action,
+    );
+    if (!access) {
+      throw new ForbiddenException();
+    }
+    req.access = access;
     return true;
   }
 }
