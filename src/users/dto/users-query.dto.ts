@@ -1,7 +1,10 @@
 import { ApiPropertyOptional } from '@nestjs/swagger';
 import { Transform } from 'class-transformer';
-import { IsIn, IsOptional, IsString } from 'class-validator';
+import { IsIn, IsInt, IsOptional, IsString, Max, Min } from 'class-validator';
 import { policy } from '../../access/project-policy.js';
+
+const ToId = () =>
+  Transform(({ value }) => (value === '' ? undefined : Number(value)));
 
 export class UsersQueryDto {
   @ApiPropertyOptional({ type: String, example: '4,3' })
@@ -11,6 +14,23 @@ export class UsersQueryDto {
   )
   @IsIn(policy.roleIds, { each: true })
   readonly role_ids?: number[];
+
+  @ApiPropertyOptional()
+  @ToId()
+  @IsOptional()
+  @IsInt()
+  @Min(1)
+  @Max(2147483647)
+  readonly group_id?: number;
+
+  // members of the groups of this trainer. A trainer always gets only the own groups
+  @ApiPropertyOptional()
+  @ToId()
+  @IsOptional()
+  @IsInt()
+  @Min(1)
+  @Max(2147483647)
+  readonly trainer_id?: number;
 
   @ApiPropertyOptional()
   @IsOptional()

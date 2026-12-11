@@ -16,6 +16,9 @@ import { policy } from '../access/project-policy.js';
 import { BusinessError } from '../common/api-response.js';
 import { monthOf, today } from '../common/dates.js';
 import { contains } from '../common/search.js';
+import { GroupTrainer } from '../groups/group-trainers.model.js';
+import { Group } from '../groups/groups.model.js';
+import { TrainerGroupsService } from '../groups/trainer-groups.service.js';
 import type { CreateUserDto } from './dto/create-user.dto.js';
 import type { UpdateUserDto } from './dto/update-user.dto.js';
 import type { UserActivityDto } from './dto/user-activity.dto.js';
@@ -38,7 +41,10 @@ export class UsersService implements OnApplicationBootstrap {
   constructor(
     @InjectModel(User) private userRepository: typeof User,
     @InjectModel(SalaryHistory) private salaryRepository: typeof SalaryHistory,
+    @InjectModel(Group) private groupRepository: typeof Group,
+    @InjectModel(GroupTrainer) private trainerRepository: typeof GroupTrainer,
     @InjectConnection() private sequelize: Sequelize,
+    private trainerGroups: TrainerGroupsService,
     private config: ConfigService,
   ) {}
 
@@ -66,10 +72,18 @@ export class UsersService implements OnApplicationBootstrap {
     this.logger.log(`User ${login} created`);
   }
 
-  getAll(query: UsersQueryDto, access: AccessContext) {
-    const where: WhereOptions[] = [this.scopeWhere(access)];
+  async getAll(query: UsersQueryDto, access: AccessContext) {
+    const where: WhereOptions[] = [await this.scopeWhere(access)];
     if (query.role_ids) {
       where.push({ role_id: query.role_ids });
+    }
+    if (query.group_id) {
+      where.push({ group_id: query.group_id });
+    }
+    if (query.trainer_id && access.scope !== 'group') {
+      where.push({
+        group_id: await this.trainerGroups.groupIds(query.trainer_id),
+      });
     }
     if (query.with_inactive !== '1') {
       where.push({ inactive: 0 });
@@ -87,7 +101,7 @@ export class UsersService implements OnApplicationBootstrap {
 
   async getOne(id: number, access: AccessContext) {
     const user = await this.getById(id);
-    if (!this.canSee(user, access)) {
+    if (!(await this.canSee(user, access))) {
       throw new ForbiddenException();
     }
     return user;
@@ -105,9 +119,14 @@ export class UsersService implements OnApplicationBootstrap {
     this.guardSuperRole(access, dto.role_id);
     const { login, password, salary, salary_from, ...fields } = dto;
     const credentials = await this.credentials(dto.role_id, login, password);
+    const group_id = await this.groupFor(dto.role_id, dto.group_id);
 
     const id = await this.sequelize.transaction(async (transaction) => {
-      const user = this.userRepository.build({ ...fields, ...credentials });
+      const user = this.userRepository.build({
+        ...fields,
+        ...credentials,
+        group_id,
+      });
       if (policy.is('personnel', user.role_id)) {
         user.start_date ??= today();
         this.startLeave(user, user.start_date);
@@ -142,13 +161,20 @@ export class UsersService implements OnApplicationBootstrap {
       this.assertSalaryMonth(salary_from);
     }
     const credentials = await this.credentials(role_id, login, password, user);
+    const group_id = await this.groupFor(role_id, dto.group_id, user);
 
     await this.sequelize.transaction(async (transaction) => {
-      user.set({ ...fields, role_id, ...credentials });
+      user.set({ ...fields, role_id, ...credentials, group_id });
       if (policy.is('personnel', role_id) && !user.leave_renewed_at) {
         this.startLeave(user, today());
       }
       await user.save({ transaction });
+      if (!policy.is('trainer', role_id)) {
+        await this.trainerRepository.destroy({
+          where: { user_id: user.id },
+          transaction,
+        });
+      }
       if (policy.is('personnel', role_id) && salary != null) {
         await this.setSalary(user.id, salary, salary_from!, transaction);
       }
@@ -185,10 +211,15 @@ export class UsersService implements OnApplicationBootstrap {
   }
 
   // Scopes of access.config.ts. A scope that is not listed here gives nothing
-  private scopeWhere(access: AccessContext): WhereOptions {
+  private async scopeWhere(access: AccessContext): Promise<WhereOptions> {
     switch (access.scope) {
       case 'all':
         return {};
+      case 'group':
+        return {
+          role_id: policy.ids('student'),
+          group_id: await this.trainerGroups.groupIds(access.userId),
+        };
       case 'students':
         return { role_id: policy.ids('student') };
       default:
@@ -196,12 +227,14 @@ export class UsersService implements OnApplicationBootstrap {
     }
   }
 
-  private canSee(user: User, access: AccessContext): boolean {
+  private async canSee(user: User, access: AccessContext): Promise<boolean> {
     switch (access.scope) {
       case 'all':
         return true;
       case 'self':
         return user.id === access.userId;
+      case 'group':
+        return this.trainerGroups.teaches(access.userId, user);
       case 'members':
         return (
           policy.is('student', user.role_id) ||
@@ -235,6 +268,36 @@ export class UsersService implements OnApplicationBootstrap {
     ) {
       throw new ForbiddenException();
     }
+  }
+
+  // The group after the change. undefined means it was not sent
+  private async groupFor(
+    roleId: number,
+    groupId: number | null | undefined,
+    user?: User,
+  ): Promise<number | null> {
+    if (policy.is('personnel', roleId)) {
+      const group = await this.groupRepository.findOne({
+        where: { type: 'staff' },
+        order: ['id'],
+      });
+      return group?.id ?? null;
+    }
+    if (!policy.is('student', roleId)) {
+      return null;
+    }
+    if (groupId === undefined) {
+      return user && policy.is('student', user.role_id) ? user.group_id : null;
+    }
+    if (
+      groupId !== null &&
+      !(await this.groupRepository.count({
+        where: { id: groupId, type: 'students' },
+      }))
+    ) {
+      throw new BadRequestException('Такої групи учнів немає');
+    }
+    return groupId;
   }
 
   // Login and password after the change: what is sent, otherwise what the user has now

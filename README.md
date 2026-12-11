@@ -17,6 +17,7 @@ src/config/      env files, database connection
 src/common/      response format, errors
 src/access/      roles and rules (access.config.ts), the guard and decorators
 src/auth/        login, JWT
+src/groups/      groups and their trainers
 src/users/       users, salary history
 src/<name>/      one module per resource
 ```

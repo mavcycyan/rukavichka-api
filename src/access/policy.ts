@@ -3,8 +3,10 @@ import type { CurrentUser } from './current-user.js';
 
 const ANY = '*';
 
-export type Kind = 'student' | 'personnel' | 'mustLogIn' | 'neverLogsIn';
-export type Scope = 'all' | 'self' | 'students' | 'members' | 'salary';
+export type Kind =
+  'student' | 'trainer' | 'personnel' | 'mustLogIn' | 'neverLogsIn';
+export type Scope =
+  'all' | 'self' | 'group' | 'students' | 'members' | 'salary';
 
 export interface AccessConfig {
   superRole: string;

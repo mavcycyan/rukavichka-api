@@ -1,6 +1,15 @@
 import { ApiHideProperty, ApiProperty } from '@nestjs/swagger';
-import { Column, DataType, HasMany, Model, Table } from 'sequelize-typescript';
+import {
+  Column,
+  DataType,
+  ForeignKey,
+  HasMany,
+  Model,
+  Table,
+} from 'sequelize-typescript';
 import { policy } from '../access/project-policy.js';
+import { GroupTrainer } from '../groups/group-trainers.model.js';
+import { Group } from '../groups/groups.model.js';
 import { SalaryHistory } from './salary-history.model.js';
 
 // Column names are the names of the API fields
@@ -31,6 +40,12 @@ export class User extends Model<User, Partial<User>> {
   @ApiProperty({ example: 4, enum: policy.roleIds })
   @Column({ type: DataType.SMALLINT, allowNull: false })
   role_id: number;
+
+  // personnel: always the group of the type "staff"
+  @ApiProperty({ example: 1, type: Number, nullable: true })
+  @ForeignKey(() => Group)
+  @Column({ type: DataType.INTEGER, allowNull: true })
+  group_id: number | null;
 
   @ApiProperty({ example: '2010-05-20' })
   @Column({ type: DataType.DATEONLY, allowNull: true })
@@ -108,6 +123,9 @@ export class User extends Model<User, Partial<User>> {
   @ApiProperty({ type: () => [SalaryHistory] })
   @HasMany(() => SalaryHistory, { onDelete: 'CASCADE' })
   salary_history?: SalaryHistory[];
+
+  @HasMany(() => GroupTrainer, { onDelete: 'CASCADE' })
+  taught_groups?: GroupTrainer[];
 
   get canLogIn(): boolean {
     return this.inactive === 0 && !policy.is('neverLogsIn', this.role_id);

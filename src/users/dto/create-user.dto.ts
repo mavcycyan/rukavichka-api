@@ -36,6 +36,14 @@ export class CreateUserDto {
   @IsIn(policy.roleIds)
   readonly role_id: number;
 
+  // for students; personnel get their group automatically
+  @ApiPropertyOptional({ example: 1, type: Number, nullable: true })
+  @IsOptional()
+  @IsInt()
+  @Min(1)
+  @Max(MAX_INT)
+  readonly group_id?: number | null;
+
   @ApiPropertyOptional({ example: 'login' })
   @IsOptional()
   @Trim()

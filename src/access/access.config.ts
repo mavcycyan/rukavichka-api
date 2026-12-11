@@ -26,23 +26,29 @@ export const accessConfig: AccessConfig = {
   // what the code asks about a role instead of its name
   kinds: {
     student: ['student'],
+    trainer: ['trainer'],
     personnel: ['director', 'trainer', 'accountant', 'staff'],
     mustLogIn: ['root', 'director', 'trainer', 'accountant'],
     neverLogsIn: ['staff'],
   },
 
-  // self: the own record; students: users of the kind "student";
+  // self: the own record; group: students of the trainer's own groups; students: users of the kind "student";
   // members: students and personnel; salary: only the salary of personnel
-  scopes: ['self', 'students', 'members', 'salary'],
+  scopes: ['self', 'group', 'students', 'members', 'salary'],
 
   rules: {
     user: {
-      list: ['director', 'accountant:students'],
-      read: ['director', 'accountant:members', 'student:self'],
+      list: ['director', 'trainer:group', 'accountant:students'],
+      read: ['director', 'trainer:group', 'accountant:members', 'student:self'],
       create: ['director'],
       update: ['director', 'accountant:salary'],
-      notes: ['director'],
+      notes: ['director', 'trainer:group'],
       activity: ['director'],
+    },
+    group: {
+      read: ['*'],
+      create: ['director'],
+      update: ['director'],
     },
     // nodenest:rules
   },
