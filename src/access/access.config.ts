@@ -50,6 +50,10 @@ export const accessConfig: AccessConfig = {
       create: ['director'],
       update: ['director'],
     },
+    payment: {
+      list: ['director', 'accountant', 'student:self'],
+      update: ['director', 'accountant'],
+    },
     // nodenest:rules
   },
 };

@@ -19,6 +19,7 @@ src/access/      roles and rules (access.config.ts), the guard and decorators
 src/auth/        login, JWT
 src/groups/      groups and their trainers
 src/users/       users, salary history
+src/payments/    monthly payments of students
 src/<name>/      one module per resource
 ```
 
