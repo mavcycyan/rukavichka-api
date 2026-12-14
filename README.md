@@ -20,6 +20,7 @@ src/auth/        login, JWT
 src/groups/      groups and their trainers
 src/users/       users, salary history
 src/payments/    monthly payments of students
+src/attendance/  attendance marks of students
 src/<name>/      one module per resource
 ```
 

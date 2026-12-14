@@ -54,6 +54,11 @@ export const accessConfig: AccessConfig = {
       list: ['director', 'accountant', 'student:self'],
       update: ['director', 'accountant'],
     },
+    attendance: {
+      list: ['director', 'accountant', 'trainer:group', 'student:self'],
+      stats: ['director', 'trainer:group'],
+      update: ['director', 'trainer:group'],
+    },
     // nodenest:rules
   },
 };
