@@ -21,6 +21,7 @@ src/groups/      groups and their trainers
 src/users/       users, salary history
 src/payments/    monthly payments of students
 src/attendance/  attendance marks of students
+src/holidays/    holidays
 src/<name>/      one module per resource
 ```
 

@@ -7,6 +7,7 @@ import { AuthModule } from './auth/auth.module.js';
 import { databaseOptions } from './config/database.js';
 import { envFilePath } from './config/env.js';
 import { GroupsModule } from './groups/groups.module.js';
+import { HolidaysModule } from './holidays/holidays.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
 import { UsersModule } from './users/users.module.js';
 
@@ -28,6 +29,7 @@ import { UsersModule } from './users/users.module.js';
     GroupsModule,
     PaymentsModule,
     AttendanceModule,
+    HolidaysModule,
     // nodenest:modules
   ],
 })

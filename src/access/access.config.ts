@@ -59,6 +59,11 @@ export const accessConfig: AccessConfig = {
       stats: ['director', 'trainer:group'],
       update: ['director', 'trainer:group'],
     },
+    holiday: {
+      read: ['*'],
+      create: ['director'],
+      delete: ['director'],
+    },
     // nodenest:rules
   },
 };
