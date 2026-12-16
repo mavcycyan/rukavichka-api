@@ -64,6 +64,10 @@ export const accessConfig: AccessConfig = {
       create: ['director'],
       delete: ['director'],
     },
+    staff: {
+      read: ['director', 'accountant'],
+      update: ['director', 'accountant'],
+    },
     // nodenest:rules
   },
 };

@@ -9,6 +9,7 @@ import { envFilePath } from './config/env.js';
 import { GroupsModule } from './groups/groups.module.js';
 import { HolidaysModule } from './holidays/holidays.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
+import { StaffModule } from './staff/staff.module.js';
 import { UsersModule } from './users/users.module.js';
 
 @Module({
@@ -30,6 +31,7 @@ import { UsersModule } from './users/users.module.js';
     PaymentsModule,
     AttendanceModule,
     HolidaysModule,
+    StaffModule,
     // nodenest:modules
   ],
 })

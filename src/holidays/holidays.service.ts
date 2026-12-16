@@ -1,5 +1,6 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectModel } from '@nestjs/sequelize';
+import { Op } from 'sequelize';
 import { BusinessError } from '../common/api-response.js';
 import type { CreateHolidayDto } from './dto/create-holiday.dto.js';
 import { Holiday } from './holidays.model.js';
@@ -10,6 +11,15 @@ export class HolidaysService {
 
   getAll() {
     return this.repository.findAll({ order: ['date'] });
+  }
+
+  // Dates of holidays of the year, YYYY-MM-DD
+  async datesOf(year: number) {
+    const holidays = await this.repository.findAll({
+      attributes: ['date'],
+      where: { date: { [Op.between]: [`${year}-01-01`, `${year}-12-31`] } },
+    });
+    return holidays.map((holiday) => holiday.date);
   }
 
   async create(date: string, dto: CreateHolidayDto) {

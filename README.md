@@ -22,6 +22,7 @@ src/users/       users, salary history
 src/payments/    monthly payments of students
 src/attendance/  attendance marks of students
 src/holidays/    holidays
+src/staff/       absences of personnel, salaries by month, leave balances
 src/<name>/      one module per resource
 ```
 
