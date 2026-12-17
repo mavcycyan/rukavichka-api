@@ -8,6 +8,7 @@ import { databaseOptions } from './config/database.js';
 import { envFilePath } from './config/env.js';
 import { GroupsModule } from './groups/groups.module.js';
 import { HolidaysModule } from './holidays/holidays.module.js';
+import { InventoryModule } from './inventory/inventory.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
 import { StaffModule } from './staff/staff.module.js';
 import { UsersModule } from './users/users.module.js';
@@ -32,6 +33,7 @@ import { UsersModule } from './users/users.module.js';
     AttendanceModule,
     HolidaysModule,
     StaffModule,
+    InventoryModule,
     // nodenest:modules
   ],
 })
