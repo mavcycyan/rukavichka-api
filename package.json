@@ -15,6 +15,9 @@
     "start:dev": "cross-env NODE_ENV=development nest start --watch",
     "start:debug": "cross-env NODE_ENV=development nest start --debug --watch",
     "start:prod": "cross-env NODE_ENV=production node dist/main",
+    "migrate": "nest build && cross-env NODE_ENV=development node dist/database/migrate.js",
+    "migrate:down": "nest build && cross-env NODE_ENV=development node dist/database/migrate.js down",
+    "migrate:prod": "cross-env NODE_ENV=production node dist/database/migrate.js",
     "lint": "oxlint --type-aware src/",
     "typecheck": "tsc --noEmit"
   },
@@ -36,7 +39,8 @@
     "rxjs": "^7.8.1",
     "sequelize": "^6.37.8",
     "sequelize-typescript": "^2.1.6",
-    "swagger-ui-express": "^5.0.1"
+    "swagger-ui-express": "^5.0.1",
+    "umzug": "^3.8.3"
   },
   "devDependencies": {
     "@nestjs/cli": "^12.0.0",

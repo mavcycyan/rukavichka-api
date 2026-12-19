@@ -1,16 +1,25 @@
-import type { ConfigService } from '@nestjs/config';
-import type { SequelizeModuleOptions } from '@nestjs/sequelize';
+import type { SequelizeOptions } from 'sequelize-typescript';
 
-export function databaseOptions(config: ConfigService): SequelizeModuleOptions {
+// get reads a variable: ConfigService in the app, process.env in scripts
+export function databaseOptions(
+  get: (key: string) => string | undefined,
+): SequelizeOptions {
+  const required = (key: string) => {
+    const value = get(key);
+    if (value === undefined) {
+      throw new Error(`Environment variable ${key} is not set`);
+    }
+    return value;
+  };
   return {
     dialect: 'postgres',
-    host: config.getOrThrow<string>('DB_HOST'),
-    port: Number(config.getOrThrow<string>('DB_PORT')),
-    username: config.getOrThrow<string>('DB_USER'),
-    password: config.getOrThrow<string>('DB_PASSWORD'),
-    database: config.getOrThrow<string>('DB_NAME'),
+    host: required('DB_HOST'),
+    port: Number(required('DB_PORT')),
+    username: required('DB_USER'),
+    password: required('DB_PASSWORD'),
+    database: required('DB_NAME'),
     // cloud databases usually require it
-    dialectOptions: config.get('DB_SSL') === 'true' ? { ssl: {} } : {},
+    dialectOptions: get('DB_SSL') === 'true' ? { ssl: {} } : {},
     logging: false,
   };
 }
