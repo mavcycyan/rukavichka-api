@@ -6,6 +6,7 @@ REST API: NestJS 12 (ESM), PostgreSQL, Sequelize, Swagger. Node.js 22+ (`nvm use
 pnpm install
 cp .development.example.env .development.env   # fill in the database and PRIVATE_KEY
 pnpm migrate                                   # creates and updates the tables
+pnpm seed                                      # demo data, into an empty database only
 pnpm start:dev                                 # http://localhost:5000, docs: /api/docs
 ```
 
@@ -16,6 +17,9 @@ Production: fill in `.production.env` or set the same variables in the environme
 Tables come only from migrations in `src/database/migrations/`, the app doesn't create them and doesn't start while a migration is pending.
 A change of a model needs a new migration: a file named by date, `2027-01-15-01-what-changes.ts`, with `up` and `down`.
 `pnpm migrate:down` takes the last migration back.
+
+`pnpm seed` fills a new database with the demo data of the front end (`src/database/seed-data/`), before the first start of the app.
+Accounts: `admin/admin123`, `director/director123`, `trainer1/trainer123`, `trainer2/trainer123`, `buh/buh123`, `student/student123`. It refuses a database with users and never runs in production.
 
 ## Structure
 

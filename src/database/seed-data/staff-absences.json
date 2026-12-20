@@ -1,0 +1,386 @@
+[
+ {
+  "user_id": 2,
+  "date": "2026-07-06",
+  "type": "vacation",
+  "id": 1
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-07",
+  "type": "vacation",
+  "id": 2
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-08",
+  "type": "vacation",
+  "id": 3
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-09",
+  "type": "vacation",
+  "id": 4
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-10",
+  "type": "vacation",
+  "id": 5
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-13",
+  "type": "vacation",
+  "id": 6
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-14",
+  "type": "vacation",
+  "id": 7
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-16",
+  "type": "vacation",
+  "id": 8
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-17",
+  "type": "vacation",
+  "id": 9
+ },
+ {
+  "user_id": 2,
+  "date": "2026-07-20",
+  "type": "vacation",
+  "id": 10
+ },
+ {
+  "user_id": 2,
+  "date": "2026-03-16",
+  "type": "sick",
+  "id": 11
+ },
+ {
+  "user_id": 2,
+  "date": "2026-03-17",
+  "type": "sick",
+  "id": 12
+ },
+ {
+  "user_id": 2,
+  "date": "2026-03-18",
+  "type": "sick",
+  "id": 13
+ },
+ {
+  "user_id": 2,
+  "date": "2026-10-20",
+  "type": "sick",
+  "id": 14
+ },
+ {
+  "user_id": 2,
+  "date": "2026-10-21",
+  "type": "sick",
+  "id": 15
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-03",
+  "type": "vacation",
+  "id": 16
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-04",
+  "type": "vacation",
+  "id": 17
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-05",
+  "type": "vacation",
+  "id": 18
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-06",
+  "type": "vacation",
+  "id": 19
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-07",
+  "type": "vacation",
+  "id": 20
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-10",
+  "type": "vacation",
+  "id": 21
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-11",
+  "type": "vacation",
+  "id": 22
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-12",
+  "type": "vacation",
+  "id": 23
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-13",
+  "type": "vacation",
+  "id": 24
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-14",
+  "type": "vacation",
+  "id": 25
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-17",
+  "type": "vacation",
+  "id": 26
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-18",
+  "type": "vacation",
+  "id": 27
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-19",
+  "type": "vacation",
+  "id": 28
+ },
+ {
+  "user_id": 3,
+  "date": "2026-08-20",
+  "type": "vacation",
+  "id": 29
+ },
+ {
+  "user_id": 3,
+  "date": "2026-10-12",
+  "type": "sick",
+  "id": 30
+ },
+ {
+  "user_id": 3,
+  "date": "2026-10-13",
+  "type": "sick",
+  "id": 31
+ },
+ {
+  "user_id": 3,
+  "date": "2026-10-14",
+  "type": "sick",
+  "id": 32
+ },
+ {
+  "user_id": 3,
+  "date": "2026-11-13",
+  "type": "unpaid",
+  "id": 33
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-17",
+  "type": "vacation",
+  "id": 34
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-18",
+  "type": "vacation",
+  "id": 35
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-19",
+  "type": "vacation",
+  "id": 36
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-20",
+  "type": "vacation",
+  "id": 37
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-21",
+  "type": "vacation",
+  "id": 38
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-25",
+  "type": "vacation",
+  "id": 39
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-26",
+  "type": "vacation",
+  "id": 40
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-27",
+  "type": "vacation",
+  "id": 41
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-28",
+  "type": "vacation",
+  "id": 42
+ },
+ {
+  "user_id": 4,
+  "date": "2026-08-31",
+  "type": "vacation",
+  "id": 43
+ },
+ {
+  "user_id": 4,
+  "date": "2026-12-01",
+  "type": "unpaid",
+  "id": 44
+ },
+ {
+  "user_id": 4,
+  "date": "2026-12-02",
+  "type": "unpaid",
+  "id": 45
+ },
+ {
+  "user_id": 4,
+  "date": "2026-05-25",
+  "type": "sick",
+  "id": 46
+ },
+ {
+  "user_id": 4,
+  "date": "2026-05-26",
+  "type": "sick",
+  "id": 47
+ },
+ {
+  "user_id": 4,
+  "date": "2026-05-27",
+  "type": "sick",
+  "id": 48
+ },
+ {
+  "user_id": 4,
+  "date": "2026-05-28",
+  "type": "sick",
+  "id": 49
+ },
+ {
+  "user_id": 5,
+  "date": "2026-06-15",
+  "type": "vacation",
+  "id": 50
+ },
+ {
+  "user_id": 5,
+  "date": "2026-06-16",
+  "type": "vacation",
+  "id": 51
+ },
+ {
+  "user_id": 5,
+  "date": "2026-06-17",
+  "type": "vacation",
+  "id": 52
+ },
+ {
+  "user_id": 5,
+  "date": "2026-06-18",
+  "type": "vacation",
+  "id": 53
+ },
+ {
+  "user_id": 5,
+  "date": "2026-06-19",
+  "type": "vacation",
+  "id": 54
+ },
+ {
+  "user_id": 5,
+  "date": "2026-06-22",
+  "type": "vacation",
+  "id": 55
+ },
+ {
+  "user_id": 5,
+  "date": "2026-06-23",
+  "type": "vacation",
+  "id": 56
+ },
+ {
+  "user_id": 5,
+  "date": "2026-11-24",
+  "type": "sick",
+  "id": 57
+ },
+ {
+  "user_id": 5,
+  "date": "2026-11-25",
+  "type": "sick",
+  "id": 58
+ },
+ {
+  "user_id": 6,
+  "date": "2026-09-14",
+  "type": "sick",
+  "id": 59
+ },
+ {
+  "user_id": 6,
+  "date": "2026-09-15",
+  "type": "sick",
+  "id": 60
+ },
+ {
+  "user_id": 6,
+  "date": "2026-09-16",
+  "type": "sick",
+  "id": 61
+ },
+ {
+  "user_id": 6,
+  "date": "2026-09-17",
+  "type": "sick",
+  "id": 62
+ },
+ {
+  "user_id": 6,
+  "date": "2026-09-18",
+  "type": "sick",
+  "id": 63
+ },
+ {
+  "user_id": 6,
+  "date": "2026-11-03",
+  "type": "unpaid",
+  "id": 64
+ }
+]

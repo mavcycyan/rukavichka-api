@@ -1,0 +1,75 @@
+[
+ {
+  "id": 1,
+  "name": "Юніори",
+  "slug": "juniors",
+  "type": "students",
+  "age": "7–11 років",
+  "monthly_fee": 600,
+  "trainer_ids": [
+   3
+  ],
+  "schedule": [
+   1,
+   3,
+   5
+  ],
+  "time": "16:00–17:00",
+  "color": "#4dabf7"
+ },
+ {
+  "id": 2,
+  "name": "Підлітки",
+  "slug": "teens",
+  "type": "students",
+  "age": "12–15 років",
+  "monthly_fee": 700,
+  "trainer_ids": [
+   4
+  ],
+  "schedule": [
+   2,
+   4,
+   6
+  ],
+  "time": "17:00–18:30",
+  "color": "#fab005"
+ },
+ {
+  "id": 3,
+  "name": "Старша група",
+  "slug": "seniors",
+  "type": "students",
+  "age": "16+ років",
+  "monthly_fee": 800,
+  "trainer_ids": [
+   3,
+   4
+  ],
+  "schedule": [
+   1,
+   3,
+   5
+  ],
+  "time": "18:30–20:00",
+  "color": "#d62f3c"
+ },
+ {
+  "id": 4,
+  "name": "Персонал",
+  "slug": "staff",
+  "type": "staff",
+  "age": "",
+  "monthly_fee": 0,
+  "trainer_ids": [],
+  "schedule": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "time": "",
+  "color": "#1d2433"
+ }
+]

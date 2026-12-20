@@ -18,6 +18,7 @@
     "migrate": "nest build && cross-env NODE_ENV=development node dist/database/migrate.js",
     "migrate:down": "nest build && cross-env NODE_ENV=development node dist/database/migrate.js down",
     "migrate:prod": "cross-env NODE_ENV=production node dist/database/migrate.js",
+    "seed": "nest build && cross-env NODE_ENV=development node dist/database/seed.js",
     "lint": "oxlint --type-aware src/",
     "typecheck": "tsc --noEmit"
   },

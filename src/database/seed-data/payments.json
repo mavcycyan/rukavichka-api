@@ -1,0 +1,3586 @@
+[
+ {
+  "id": 1,
+  "student_id": 10,
+  "year": 2024,
+  "month": 9,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 2,
+  "student_id": 10,
+  "year": 2024,
+  "month": 10,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 3,
+  "student_id": 10,
+  "year": 2024,
+  "month": 11,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 4,
+  "student_id": 10,
+  "year": 2024,
+  "month": 12,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 5,
+  "student_id": 10,
+  "year": 2025,
+  "month": 1,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 6,
+  "student_id": 10,
+  "year": 2025,
+  "month": 2,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 7,
+  "student_id": 10,
+  "year": 2025,
+  "month": 3,
+  "paid": 250,
+  "required": 500
+ },
+ {
+  "id": 8,
+  "student_id": 10,
+  "year": 2025,
+  "month": 4,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 9,
+  "student_id": 10,
+  "year": 2025,
+  "month": 5,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 10,
+  "student_id": 10,
+  "year": 2025,
+  "month": 6,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 11,
+  "student_id": 10,
+  "year": 2025,
+  "month": 7,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 12,
+  "student_id": 10,
+  "year": 2025,
+  "month": 8,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 13,
+  "student_id": 10,
+  "year": 2025,
+  "month": 9,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 14,
+  "student_id": 10,
+  "year": 2025,
+  "month": 10,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 15,
+  "student_id": 10,
+  "year": 2025,
+  "month": 11,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 16,
+  "student_id": 10,
+  "year": 2025,
+  "month": 12,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 17,
+  "student_id": 10,
+  "year": 2026,
+  "month": 1,
+  "paid": 300,
+  "required": 600
+ },
+ {
+  "id": 18,
+  "student_id": 10,
+  "year": 2026,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 19,
+  "student_id": 10,
+  "year": 2026,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 20,
+  "student_id": 10,
+  "year": 2026,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 21,
+  "student_id": 10,
+  "year": 2026,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 22,
+  "student_id": 10,
+  "year": 2026,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 23,
+  "student_id": 10,
+  "year": 2026,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 24,
+  "student_id": 10,
+  "year": 2026,
+  "month": 8,
+  "paid": 0,
+  "required": 600
+ },
+ {
+  "id": 25,
+  "student_id": 10,
+  "year": 2026,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 26,
+  "student_id": 10,
+  "year": 2026,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 27,
+  "student_id": 10,
+  "year": 2026,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 28,
+  "student_id": 10,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 600
+ },
+ {
+  "id": 29,
+  "student_id": 11,
+  "year": 2025,
+  "month": 1,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 30,
+  "student_id": 11,
+  "year": 2025,
+  "month": 2,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 31,
+  "student_id": 11,
+  "year": 2025,
+  "month": 3,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 32,
+  "student_id": 11,
+  "year": 2025,
+  "month": 4,
+  "paid": 250,
+  "required": 500
+ },
+ {
+  "id": 33,
+  "student_id": 11,
+  "year": 2025,
+  "month": 5,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 34,
+  "student_id": 11,
+  "year": 2025,
+  "month": 6,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 35,
+  "student_id": 11,
+  "year": 2025,
+  "month": 7,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 36,
+  "student_id": 11,
+  "year": 2025,
+  "month": 8,
+  "paid": 250,
+  "required": 500
+ },
+ {
+  "id": 37,
+  "student_id": 11,
+  "year": 2025,
+  "month": 9,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 38,
+  "student_id": 11,
+  "year": 2025,
+  "month": 10,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 39,
+  "student_id": 11,
+  "year": 2025,
+  "month": 11,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 40,
+  "student_id": 11,
+  "year": 2025,
+  "month": 12,
+  "paid": 250,
+  "required": 500
+ },
+ {
+  "id": 41,
+  "student_id": 11,
+  "year": 2026,
+  "month": 1,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 42,
+  "student_id": 11,
+  "year": 2026,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 43,
+  "student_id": 11,
+  "year": 2026,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 44,
+  "student_id": 11,
+  "year": 2026,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 45,
+  "student_id": 11,
+  "year": 2026,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 46,
+  "student_id": 11,
+  "year": 2026,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 47,
+  "student_id": 11,
+  "year": 2026,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 48,
+  "student_id": 11,
+  "year": 2026,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 49,
+  "student_id": 11,
+  "year": 2026,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 50,
+  "student_id": 11,
+  "year": 2026,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 51,
+  "student_id": 11,
+  "year": 2026,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 52,
+  "student_id": 11,
+  "year": 2026,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 53,
+  "student_id": 12,
+  "year": 2025,
+  "month": 9,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 54,
+  "student_id": 12,
+  "year": 2025,
+  "month": 10,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 55,
+  "student_id": 12,
+  "year": 2025,
+  "month": 11,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 56,
+  "student_id": 12,
+  "year": 2025,
+  "month": 12,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 57,
+  "student_id": 12,
+  "year": 2026,
+  "month": 1,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 58,
+  "student_id": 12,
+  "year": 2026,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 59,
+  "student_id": 12,
+  "year": 2026,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 60,
+  "student_id": 12,
+  "year": 2026,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 61,
+  "student_id": 12,
+  "year": 2026,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 62,
+  "student_id": 12,
+  "year": 2026,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 63,
+  "student_id": 12,
+  "year": 2026,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 64,
+  "student_id": 12,
+  "year": 2026,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 65,
+  "student_id": 12,
+  "year": 2026,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 66,
+  "student_id": 12,
+  "year": 2026,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 67,
+  "student_id": 12,
+  "year": 2026,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 68,
+  "student_id": 12,
+  "year": 2026,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 69,
+  "student_id": 13,
+  "year": 2026,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 70,
+  "student_id": 13,
+  "year": 2026,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 71,
+  "student_id": 13,
+  "year": 2026,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 72,
+  "student_id": 13,
+  "year": 2026,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 73,
+  "student_id": 13,
+  "year": 2026,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 74,
+  "student_id": 13,
+  "year": 2026,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 75,
+  "student_id": 13,
+  "year": 2026,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 76,
+  "student_id": 13,
+  "year": 2026,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 77,
+  "student_id": 13,
+  "year": 2026,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 78,
+  "student_id": 13,
+  "year": 2026,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 79,
+  "student_id": 13,
+  "year": 2026,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 80,
+  "student_id": 14,
+  "year": 2024,
+  "month": 10,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 81,
+  "student_id": 14,
+  "year": 2024,
+  "month": 11,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 82,
+  "student_id": 14,
+  "year": 2024,
+  "month": 12,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 83,
+  "student_id": 14,
+  "year": 2025,
+  "month": 1,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 84,
+  "student_id": 14,
+  "year": 2025,
+  "month": 2,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 85,
+  "student_id": 14,
+  "year": 2025,
+  "month": 3,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 86,
+  "student_id": 14,
+  "year": 2025,
+  "month": 4,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 87,
+  "student_id": 14,
+  "year": 2025,
+  "month": 5,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 88,
+  "student_id": 14,
+  "year": 2025,
+  "month": 6,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 89,
+  "student_id": 14,
+  "year": 2025,
+  "month": 7,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 90,
+  "student_id": 14,
+  "year": 2025,
+  "month": 8,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 91,
+  "student_id": 14,
+  "year": 2025,
+  "month": 9,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 92,
+  "student_id": 14,
+  "year": 2025,
+  "month": 10,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 93,
+  "student_id": 14,
+  "year": 2025,
+  "month": 11,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 94,
+  "student_id": 14,
+  "year": 2025,
+  "month": 12,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 95,
+  "student_id": 14,
+  "year": 2026,
+  "month": 1,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 96,
+  "student_id": 14,
+  "year": 2026,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 97,
+  "student_id": 14,
+  "year": 2026,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 98,
+  "student_id": 14,
+  "year": 2026,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 99,
+  "student_id": 14,
+  "year": 2026,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 100,
+  "student_id": 14,
+  "year": 2026,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 101,
+  "student_id": 14,
+  "year": 2026,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 102,
+  "student_id": 14,
+  "year": 2026,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 103,
+  "student_id": 14,
+  "year": 2026,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 104,
+  "student_id": 14,
+  "year": 2026,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 105,
+  "student_id": 14,
+  "year": 2026,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 106,
+  "student_id": 14,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 600
+ },
+ {
+  "id": 107,
+  "student_id": 15,
+  "year": 2026,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 108,
+  "student_id": 15,
+  "year": 2026,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 109,
+  "student_id": 15,
+  "year": 2026,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 110,
+  "student_id": 15,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 600
+ },
+ {
+  "id": 111,
+  "student_id": 16,
+  "year": 2025,
+  "month": 3,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 112,
+  "student_id": 16,
+  "year": 2025,
+  "month": 4,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 113,
+  "student_id": 16,
+  "year": 2025,
+  "month": 5,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 114,
+  "student_id": 16,
+  "year": 2025,
+  "month": 6,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 115,
+  "student_id": 16,
+  "year": 2025,
+  "month": 7,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 116,
+  "student_id": 16,
+  "year": 2025,
+  "month": 8,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 117,
+  "student_id": 16,
+  "year": 2025,
+  "month": 9,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 118,
+  "student_id": 16,
+  "year": 2025,
+  "month": 10,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 119,
+  "student_id": 16,
+  "year": 2025,
+  "month": 11,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 120,
+  "student_id": 16,
+  "year": 2025,
+  "month": 12,
+  "paid": 500,
+  "required": 500
+ },
+ {
+  "id": 121,
+  "student_id": 16,
+  "year": 2026,
+  "month": 1,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 122,
+  "student_id": 16,
+  "year": 2026,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 123,
+  "student_id": 16,
+  "year": 2026,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 124,
+  "student_id": 16,
+  "year": 2026,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 125,
+  "student_id": 16,
+  "year": 2026,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 126,
+  "student_id": 16,
+  "year": 2026,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 127,
+  "student_id": 16,
+  "year": 2026,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 128,
+  "student_id": 16,
+  "year": 2026,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 129,
+  "student_id": 16,
+  "year": 2026,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 130,
+  "student_id": 16,
+  "year": 2026,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 131,
+  "student_id": 16,
+  "year": 2026,
+  "month": 11,
+  "paid": 0,
+  "required": 600
+ },
+ {
+  "id": 132,
+  "student_id": 16,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 600
+ },
+ {
+  "id": 133,
+  "student_id": 17,
+  "year": 2026,
+  "month": 10,
+  "paid": 400,
+  "required": 400
+ },
+ {
+  "id": 134,
+  "student_id": 17,
+  "year": 2026,
+  "month": 11,
+  "paid": 400,
+  "required": 400
+ },
+ {
+  "id": 135,
+  "student_id": 17,
+  "year": 2026,
+  "month": 12,
+  "paid": 400,
+  "required": 400
+ },
+ {
+  "id": 136,
+  "student_id": 18,
+  "year": 2024,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 137,
+  "student_id": 18,
+  "year": 2024,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 138,
+  "student_id": 18,
+  "year": 2024,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 139,
+  "student_id": 18,
+  "year": 2024,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 140,
+  "student_id": 18,
+  "year": 2025,
+  "month": 1,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 141,
+  "student_id": 18,
+  "year": 2025,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 142,
+  "student_id": 18,
+  "year": 2025,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 143,
+  "student_id": 18,
+  "year": 2025,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 144,
+  "student_id": 18,
+  "year": 2025,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 145,
+  "student_id": 18,
+  "year": 2025,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 146,
+  "student_id": 18,
+  "year": 2025,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 147,
+  "student_id": 18,
+  "year": 2025,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 148,
+  "student_id": 18,
+  "year": 2025,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 149,
+  "student_id": 18,
+  "year": 2025,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 150,
+  "student_id": 18,
+  "year": 2025,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 151,
+  "student_id": 18,
+  "year": 2025,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 152,
+  "student_id": 18,
+  "year": 2026,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 153,
+  "student_id": 18,
+  "year": 2026,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 154,
+  "student_id": 18,
+  "year": 2026,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 155,
+  "student_id": 18,
+  "year": 2026,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 156,
+  "student_id": 18,
+  "year": 2026,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 157,
+  "student_id": 18,
+  "year": 2026,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 158,
+  "student_id": 18,
+  "year": 2026,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 159,
+  "student_id": 18,
+  "year": 2026,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 160,
+  "student_id": 18,
+  "year": 2026,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 161,
+  "student_id": 18,
+  "year": 2026,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 162,
+  "student_id": 18,
+  "year": 2026,
+  "month": 11,
+  "paid": 0,
+  "required": 700
+ },
+ {
+  "id": 163,
+  "student_id": 18,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 700
+ },
+ {
+  "id": 164,
+  "student_id": 19,
+  "year": 2025,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 165,
+  "student_id": 19,
+  "year": 2025,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 166,
+  "student_id": 19,
+  "year": 2025,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 167,
+  "student_id": 19,
+  "year": 2025,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 168,
+  "student_id": 19,
+  "year": 2025,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 169,
+  "student_id": 19,
+  "year": 2025,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 170,
+  "student_id": 19,
+  "year": 2025,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 171,
+  "student_id": 19,
+  "year": 2025,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 172,
+  "student_id": 19,
+  "year": 2025,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 173,
+  "student_id": 19,
+  "year": 2025,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 174,
+  "student_id": 19,
+  "year": 2025,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 175,
+  "student_id": 19,
+  "year": 2026,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 176,
+  "student_id": 19,
+  "year": 2026,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 177,
+  "student_id": 19,
+  "year": 2026,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 178,
+  "student_id": 19,
+  "year": 2026,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 179,
+  "student_id": 19,
+  "year": 2026,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 180,
+  "student_id": 19,
+  "year": 2026,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 181,
+  "student_id": 19,
+  "year": 2026,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 182,
+  "student_id": 19,
+  "year": 2026,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 183,
+  "student_id": 19,
+  "year": 2026,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 184,
+  "student_id": 19,
+  "year": 2026,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 185,
+  "student_id": 19,
+  "year": 2026,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 186,
+  "student_id": 19,
+  "year": 2026,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 187,
+  "student_id": 20,
+  "year": 2024,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 188,
+  "student_id": 20,
+  "year": 2024,
+  "month": 10,
+  "paid": 300,
+  "required": 600
+ },
+ {
+  "id": 189,
+  "student_id": 20,
+  "year": 2024,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 190,
+  "student_id": 20,
+  "year": 2024,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 191,
+  "student_id": 20,
+  "year": 2025,
+  "month": 1,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 192,
+  "student_id": 20,
+  "year": 2025,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 193,
+  "student_id": 20,
+  "year": 2025,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 194,
+  "student_id": 20,
+  "year": 2025,
+  "month": 4,
+  "paid": 300,
+  "required": 600
+ },
+ {
+  "id": 195,
+  "student_id": 20,
+  "year": 2025,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 196,
+  "student_id": 20,
+  "year": 2025,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 197,
+  "student_id": 20,
+  "year": 2025,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 198,
+  "student_id": 20,
+  "year": 2025,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 199,
+  "student_id": 20,
+  "year": 2025,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 200,
+  "student_id": 20,
+  "year": 2025,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 201,
+  "student_id": 20,
+  "year": 2025,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 202,
+  "student_id": 20,
+  "year": 2025,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 203,
+  "student_id": 20,
+  "year": 2026,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 204,
+  "student_id": 20,
+  "year": 2026,
+  "month": 2,
+  "paid": 350,
+  "required": 700
+ },
+ {
+  "id": 205,
+  "student_id": 20,
+  "year": 2026,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 206,
+  "student_id": 20,
+  "year": 2026,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 207,
+  "student_id": 20,
+  "year": 2026,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 208,
+  "student_id": 20,
+  "year": 2026,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 209,
+  "student_id": 20,
+  "year": 2026,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 210,
+  "student_id": 20,
+  "year": 2026,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 211,
+  "student_id": 20,
+  "year": 2026,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 212,
+  "student_id": 20,
+  "year": 2026,
+  "month": 10,
+  "paid": 350,
+  "required": 700
+ },
+ {
+  "id": 213,
+  "student_id": 20,
+  "year": 2026,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 214,
+  "student_id": 20,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 700
+ },
+ {
+  "id": 215,
+  "student_id": 21,
+  "year": 2025,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 216,
+  "student_id": 21,
+  "year": 2025,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 217,
+  "student_id": 21,
+  "year": 2025,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 218,
+  "student_id": 21,
+  "year": 2025,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 219,
+  "student_id": 21,
+  "year": 2026,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 220,
+  "student_id": 21,
+  "year": 2026,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 221,
+  "student_id": 21,
+  "year": 2026,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 222,
+  "student_id": 21,
+  "year": 2026,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 223,
+  "student_id": 21,
+  "year": 2026,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 224,
+  "student_id": 21,
+  "year": 2026,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 225,
+  "student_id": 22,
+  "year": 2026,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 226,
+  "student_id": 22,
+  "year": 2026,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 227,
+  "student_id": 22,
+  "year": 2026,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 228,
+  "student_id": 22,
+  "year": 2026,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 229,
+  "student_id": 22,
+  "year": 2026,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 230,
+  "student_id": 22,
+  "year": 2026,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 231,
+  "student_id": 22,
+  "year": 2026,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 232,
+  "student_id": 22,
+  "year": 2026,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 233,
+  "student_id": 22,
+  "year": 2026,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 234,
+  "student_id": 22,
+  "year": 2026,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 235,
+  "student_id": 22,
+  "year": 2026,
+  "month": 11,
+  "paid": 350,
+  "required": 700
+ },
+ {
+  "id": 236,
+  "student_id": 22,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 700
+ },
+ {
+  "id": 237,
+  "student_id": 23,
+  "year": 2025,
+  "month": 5,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 238,
+  "student_id": 23,
+  "year": 2025,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 239,
+  "student_id": 23,
+  "year": 2025,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 240,
+  "student_id": 23,
+  "year": 2025,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 241,
+  "student_id": 23,
+  "year": 2025,
+  "month": 9,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 242,
+  "student_id": 23,
+  "year": 2025,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 243,
+  "student_id": 23,
+  "year": 2025,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 244,
+  "student_id": 23,
+  "year": 2025,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 245,
+  "student_id": 23,
+  "year": 2026,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 246,
+  "student_id": 23,
+  "year": 2026,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 247,
+  "student_id": 23,
+  "year": 2026,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 248,
+  "student_id": 23,
+  "year": 2026,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 249,
+  "student_id": 23,
+  "year": 2026,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 250,
+  "student_id": 23,
+  "year": 2026,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 251,
+  "student_id": 23,
+  "year": 2026,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 252,
+  "student_id": 23,
+  "year": 2026,
+  "month": 8,
+  "paid": 0,
+  "required": 700
+ },
+ {
+  "id": 253,
+  "student_id": 23,
+  "year": 2026,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 254,
+  "student_id": 23,
+  "year": 2026,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 255,
+  "student_id": 23,
+  "year": 2026,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 256,
+  "student_id": 23,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 700
+ },
+ {
+  "id": 257,
+  "student_id": 24,
+  "year": 2026,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 258,
+  "student_id": 24,
+  "year": 2026,
+  "month": 10,
+  "paid": 0,
+  "required": 700
+ },
+ {
+  "id": 259,
+  "student_id": 24,
+  "year": 2026,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 260,
+  "student_id": 24,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 700
+ },
+ {
+  "id": 261,
+  "student_id": 25,
+  "year": 2024,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 262,
+  "student_id": 25,
+  "year": 2024,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 263,
+  "student_id": 25,
+  "year": 2025,
+  "month": 1,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 264,
+  "student_id": 25,
+  "year": 2025,
+  "month": 2,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 265,
+  "student_id": 25,
+  "year": 2025,
+  "month": 3,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 266,
+  "student_id": 25,
+  "year": 2025,
+  "month": 4,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 267,
+  "student_id": 25,
+  "year": 2025,
+  "month": 5,
+  "paid": 300,
+  "required": 600
+ },
+ {
+  "id": 268,
+  "student_id": 25,
+  "year": 2025,
+  "month": 6,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 269,
+  "student_id": 25,
+  "year": 2025,
+  "month": 7,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 270,
+  "student_id": 25,
+  "year": 2025,
+  "month": 8,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 271,
+  "student_id": 25,
+  "year": 2025,
+  "month": 9,
+  "paid": 300,
+  "required": 600
+ },
+ {
+  "id": 272,
+  "student_id": 25,
+  "year": 2025,
+  "month": 10,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 273,
+  "student_id": 25,
+  "year": 2025,
+  "month": 11,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 274,
+  "student_id": 25,
+  "year": 2025,
+  "month": 12,
+  "paid": 600,
+  "required": 600
+ },
+ {
+  "id": 275,
+  "student_id": 25,
+  "year": 2026,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 276,
+  "student_id": 25,
+  "year": 2026,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 277,
+  "student_id": 25,
+  "year": 2026,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 278,
+  "student_id": 25,
+  "year": 2026,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 279,
+  "student_id": 25,
+  "year": 2026,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 280,
+  "student_id": 25,
+  "year": 2026,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 281,
+  "student_id": 25,
+  "year": 2026,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 282,
+  "student_id": 25,
+  "year": 2026,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 283,
+  "student_id": 25,
+  "year": 2026,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 284,
+  "student_id": 25,
+  "year": 2026,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 285,
+  "student_id": 25,
+  "year": 2026,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 286,
+  "student_id": 25,
+  "year": 2026,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 287,
+  "student_id": 26,
+  "year": 2024,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 288,
+  "student_id": 26,
+  "year": 2024,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 289,
+  "student_id": 26,
+  "year": 2024,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 290,
+  "student_id": 26,
+  "year": 2024,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 291,
+  "student_id": 26,
+  "year": 2025,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 292,
+  "student_id": 26,
+  "year": 2025,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 293,
+  "student_id": 26,
+  "year": 2025,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 294,
+  "student_id": 26,
+  "year": 2025,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 295,
+  "student_id": 26,
+  "year": 2025,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 296,
+  "student_id": 26,
+  "year": 2025,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 297,
+  "student_id": 26,
+  "year": 2025,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 298,
+  "student_id": 26,
+  "year": 2025,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 299,
+  "student_id": 26,
+  "year": 2025,
+  "month": 9,
+  "paid": 350,
+  "required": 700
+ },
+ {
+  "id": 300,
+  "student_id": 26,
+  "year": 2025,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 301,
+  "student_id": 26,
+  "year": 2025,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 302,
+  "student_id": 26,
+  "year": 2025,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 303,
+  "student_id": 26,
+  "year": 2026,
+  "month": 1,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 304,
+  "student_id": 26,
+  "year": 2026,
+  "month": 2,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 305,
+  "student_id": 26,
+  "year": 2026,
+  "month": 3,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 306,
+  "student_id": 26,
+  "year": 2026,
+  "month": 4,
+  "paid": 400,
+  "required": 800
+ },
+ {
+  "id": 307,
+  "student_id": 26,
+  "year": 2026,
+  "month": 5,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 308,
+  "student_id": 26,
+  "year": 2026,
+  "month": 6,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 309,
+  "student_id": 26,
+  "year": 2026,
+  "month": 7,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 310,
+  "student_id": 26,
+  "year": 2026,
+  "month": 8,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 311,
+  "student_id": 26,
+  "year": 2026,
+  "month": 9,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 312,
+  "student_id": 26,
+  "year": 2026,
+  "month": 10,
+  "paid": 0,
+  "required": 800
+ },
+ {
+  "id": 313,
+  "student_id": 26,
+  "year": 2026,
+  "month": 11,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 314,
+  "student_id": 26,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 800
+ },
+ {
+  "id": 315,
+  "student_id": 27,
+  "year": 2025,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 316,
+  "student_id": 27,
+  "year": 2025,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 317,
+  "student_id": 27,
+  "year": 2025,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 318,
+  "student_id": 27,
+  "year": 2025,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 319,
+  "student_id": 27,
+  "year": 2025,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 320,
+  "student_id": 27,
+  "year": 2025,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 321,
+  "student_id": 27,
+  "year": 2025,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 322,
+  "student_id": 27,
+  "year": 2025,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 323,
+  "student_id": 27,
+  "year": 2025,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 324,
+  "student_id": 27,
+  "year": 2025,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 325,
+  "student_id": 27,
+  "year": 2025,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 326,
+  "student_id": 27,
+  "year": 2025,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 327,
+  "student_id": 27,
+  "year": 2026,
+  "month": 1,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 328,
+  "student_id": 27,
+  "year": 2026,
+  "month": 2,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 329,
+  "student_id": 27,
+  "year": 2026,
+  "month": 3,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 330,
+  "student_id": 27,
+  "year": 2026,
+  "month": 4,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 331,
+  "student_id": 27,
+  "year": 2026,
+  "month": 5,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 332,
+  "student_id": 27,
+  "year": 2026,
+  "month": 6,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 333,
+  "student_id": 27,
+  "year": 2026,
+  "month": 7,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 334,
+  "student_id": 27,
+  "year": 2026,
+  "month": 8,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 335,
+  "student_id": 27,
+  "year": 2026,
+  "month": 9,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 336,
+  "student_id": 27,
+  "year": 2026,
+  "month": 10,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 337,
+  "student_id": 27,
+  "year": 2026,
+  "month": 11,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 338,
+  "student_id": 27,
+  "year": 2026,
+  "month": 12,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 339,
+  "student_id": 28,
+  "year": 2024,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 340,
+  "student_id": 28,
+  "year": 2024,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 341,
+  "student_id": 28,
+  "year": 2024,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 342,
+  "student_id": 28,
+  "year": 2024,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 343,
+  "student_id": 28,
+  "year": 2025,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 344,
+  "student_id": 28,
+  "year": 2025,
+  "month": 2,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 345,
+  "student_id": 28,
+  "year": 2025,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 346,
+  "student_id": 28,
+  "year": 2025,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 347,
+  "student_id": 28,
+  "year": 2025,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 348,
+  "student_id": 28,
+  "year": 2025,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 349,
+  "student_id": 28,
+  "year": 2025,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 350,
+  "student_id": 28,
+  "year": 2025,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 351,
+  "student_id": 28,
+  "year": 2025,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 352,
+  "student_id": 28,
+  "year": 2025,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 353,
+  "student_id": 28,
+  "year": 2025,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 354,
+  "student_id": 28,
+  "year": 2025,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 355,
+  "student_id": 28,
+  "year": 2026,
+  "month": 1,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 356,
+  "student_id": 28,
+  "year": 2026,
+  "month": 2,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 357,
+  "student_id": 28,
+  "year": 2026,
+  "month": 3,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 358,
+  "student_id": 28,
+  "year": 2026,
+  "month": 4,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 359,
+  "student_id": 28,
+  "year": 2026,
+  "month": 5,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 360,
+  "student_id": 28,
+  "year": 2026,
+  "month": 6,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 361,
+  "student_id": 28,
+  "year": 2026,
+  "month": 7,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 362,
+  "student_id": 28,
+  "year": 2026,
+  "month": 8,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 363,
+  "student_id": 28,
+  "year": 2026,
+  "month": 9,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 364,
+  "student_id": 28,
+  "year": 2026,
+  "month": 10,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 365,
+  "student_id": 28,
+  "year": 2026,
+  "month": 11,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 366,
+  "student_id": 28,
+  "year": 2026,
+  "month": 12,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 367,
+  "student_id": 29,
+  "year": 2025,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 368,
+  "student_id": 29,
+  "year": 2025,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 369,
+  "student_id": 29,
+  "year": 2025,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 370,
+  "student_id": 29,
+  "year": 2025,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 371,
+  "student_id": 29,
+  "year": 2026,
+  "month": 1,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 372,
+  "student_id": 29,
+  "year": 2026,
+  "month": 2,
+  "paid": 400,
+  "required": 800
+ },
+ {
+  "id": 373,
+  "student_id": 29,
+  "year": 2026,
+  "month": 3,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 374,
+  "student_id": 29,
+  "year": 2026,
+  "month": 4,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 375,
+  "student_id": 29,
+  "year": 2026,
+  "month": 5,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 376,
+  "student_id": 29,
+  "year": 2026,
+  "month": 6,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 377,
+  "student_id": 29,
+  "year": 2026,
+  "month": 7,
+  "paid": 400,
+  "required": 800
+ },
+ {
+  "id": 378,
+  "student_id": 29,
+  "year": 2026,
+  "month": 8,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 379,
+  "student_id": 29,
+  "year": 2026,
+  "month": 9,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 380,
+  "student_id": 29,
+  "year": 2026,
+  "month": 10,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 381,
+  "student_id": 29,
+  "year": 2026,
+  "month": 11,
+  "paid": 400,
+  "required": 800
+ },
+ {
+  "id": 382,
+  "student_id": 29,
+  "year": 2026,
+  "month": 12,
+  "paid": 400,
+  "required": 800
+ },
+ {
+  "id": 383,
+  "student_id": 30,
+  "year": 2025,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 384,
+  "student_id": 30,
+  "year": 2025,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 385,
+  "student_id": 30,
+  "year": 2025,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 386,
+  "student_id": 30,
+  "year": 2025,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 387,
+  "student_id": 30,
+  "year": 2025,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 388,
+  "student_id": 30,
+  "year": 2025,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 389,
+  "student_id": 30,
+  "year": 2025,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 390,
+  "student_id": 30,
+  "year": 2025,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 391,
+  "student_id": 30,
+  "year": 2025,
+  "month": 11,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 392,
+  "student_id": 30,
+  "year": 2025,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 393,
+  "student_id": 30,
+  "year": 2026,
+  "month": 1,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 394,
+  "student_id": 30,
+  "year": 2026,
+  "month": 2,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 395,
+  "student_id": 30,
+  "year": 2026,
+  "month": 3,
+  "paid": 0,
+  "required": 800
+ },
+ {
+  "id": 396,
+  "student_id": 30,
+  "year": 2026,
+  "month": 4,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 397,
+  "student_id": 30,
+  "year": 2026,
+  "month": 5,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 398,
+  "student_id": 30,
+  "year": 2026,
+  "month": 6,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 399,
+  "student_id": 30,
+  "year": 2026,
+  "month": 7,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 400,
+  "student_id": 30,
+  "year": 2026,
+  "month": 8,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 401,
+  "student_id": 30,
+  "year": 2026,
+  "month": 9,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 402,
+  "student_id": 30,
+  "year": 2026,
+  "month": 10,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 403,
+  "student_id": 30,
+  "year": 2026,
+  "month": 11,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 404,
+  "student_id": 30,
+  "year": 2026,
+  "month": 12,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 405,
+  "student_id": 31,
+  "year": 2026,
+  "month": 3,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 406,
+  "student_id": 31,
+  "year": 2026,
+  "month": 4,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 407,
+  "student_id": 31,
+  "year": 2026,
+  "month": 5,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 408,
+  "student_id": 31,
+  "year": 2026,
+  "month": 6,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 409,
+  "student_id": 31,
+  "year": 2026,
+  "month": 7,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 410,
+  "student_id": 31,
+  "year": 2026,
+  "month": 8,
+  "paid": 400,
+  "required": 800
+ },
+ {
+  "id": 411,
+  "student_id": 31,
+  "year": 2026,
+  "month": 9,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 412,
+  "student_id": 31,
+  "year": 2026,
+  "month": 10,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 413,
+  "student_id": 31,
+  "year": 2026,
+  "month": 11,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 414,
+  "student_id": 31,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 800
+ },
+ {
+  "id": 415,
+  "student_id": 32,
+  "year": 2024,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 416,
+  "student_id": 32,
+  "year": 2024,
+  "month": 11,
+  "paid": 350,
+  "required": 700
+ },
+ {
+  "id": 417,
+  "student_id": 32,
+  "year": 2024,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 418,
+  "student_id": 32,
+  "year": 2025,
+  "month": 1,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 419,
+  "student_id": 32,
+  "year": 2025,
+  "month": 2,
+  "paid": 350,
+  "required": 700
+ },
+ {
+  "id": 420,
+  "student_id": 32,
+  "year": 2025,
+  "month": 3,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 421,
+  "student_id": 32,
+  "year": 2025,
+  "month": 4,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 422,
+  "student_id": 32,
+  "year": 2025,
+  "month": 5,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 423,
+  "student_id": 32,
+  "year": 2025,
+  "month": 6,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 424,
+  "student_id": 32,
+  "year": 2025,
+  "month": 7,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 425,
+  "student_id": 32,
+  "year": 2025,
+  "month": 8,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 426,
+  "student_id": 32,
+  "year": 2025,
+  "month": 9,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 427,
+  "student_id": 32,
+  "year": 2025,
+  "month": 10,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 428,
+  "student_id": 32,
+  "year": 2025,
+  "month": 11,
+  "paid": 350,
+  "required": 700
+ },
+ {
+  "id": 429,
+  "student_id": 32,
+  "year": 2025,
+  "month": 12,
+  "paid": 700,
+  "required": 700
+ },
+ {
+  "id": 430,
+  "student_id": 32,
+  "year": 2026,
+  "month": 1,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 431,
+  "student_id": 32,
+  "year": 2026,
+  "month": 2,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 432,
+  "student_id": 32,
+  "year": 2026,
+  "month": 3,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 433,
+  "student_id": 32,
+  "year": 2026,
+  "month": 4,
+  "paid": 400,
+  "required": 800
+ },
+ {
+  "id": 434,
+  "student_id": 32,
+  "year": 2026,
+  "month": 5,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 435,
+  "student_id": 32,
+  "year": 2026,
+  "month": 6,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 436,
+  "student_id": 32,
+  "year": 2026,
+  "month": 7,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 437,
+  "student_id": 32,
+  "year": 2026,
+  "month": 8,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 438,
+  "student_id": 32,
+  "year": 2026,
+  "month": 9,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 439,
+  "student_id": 32,
+  "year": 2026,
+  "month": 10,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 440,
+  "student_id": 32,
+  "year": 2026,
+  "month": 11,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 441,
+  "student_id": 32,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 800
+ },
+ {
+  "id": 442,
+  "student_id": 33,
+  "year": 2026,
+  "month": 6,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 443,
+  "student_id": 33,
+  "year": 2026,
+  "month": 7,
+  "paid": 400,
+  "required": 800
+ },
+ {
+  "id": 444,
+  "student_id": 33,
+  "year": 2026,
+  "month": 8,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 445,
+  "student_id": 33,
+  "year": 2026,
+  "month": 9,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 446,
+  "student_id": 33,
+  "year": 2026,
+  "month": 10,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 447,
+  "student_id": 33,
+  "year": 2026,
+  "month": 11,
+  "paid": 800,
+  "required": 800
+ },
+ {
+  "id": 448,
+  "student_id": 33,
+  "year": 2026,
+  "month": 12,
+  "paid": 0,
+  "required": 800
+ }
+]

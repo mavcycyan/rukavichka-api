@@ -1,0 +1,6344 @@
+[
+ {
+  "id": 1,
+  "student_id": 10,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 2,
+  "student_id": 10,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 3,
+  "student_id": 10,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 4,
+  "student_id": 10,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 5,
+  "student_id": 10,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": "Нарешті тримає руки біля підборіддя весь раунд."
+ },
+ {
+  "id": 6,
+  "student_id": 10,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 7,
+  "student_id": 10,
+  "date": "2026-09-16",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 8,
+  "student_id": 10,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 9,
+  "student_id": 10,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 10,
+  "student_id": 10,
+  "date": "2026-09-23",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 11,
+  "student_id": 10,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 12,
+  "student_id": 10,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 13,
+  "student_id": 10,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 14,
+  "student_id": 10,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 15,
+  "student_id": 10,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 16,
+  "student_id": 10,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 17,
+  "student_id": 10,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 18,
+  "student_id": 10,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 19,
+  "student_id": 10,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 20,
+  "student_id": 10,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 21,
+  "student_id": 10,
+  "date": "2026-10-19",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 22,
+  "student_id": 10,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": "Перший спаринг — тримався впевнено."
+ },
+ {
+  "id": 23,
+  "student_id": 10,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 24,
+  "student_id": 10,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 25,
+  "student_id": 10,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 26,
+  "student_id": 10,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 27,
+  "student_id": 10,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 28,
+  "student_id": 10,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 29,
+  "student_id": 10,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 30,
+  "student_id": 10,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 31,
+  "student_id": 10,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 32,
+  "student_id": 10,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 33,
+  "student_id": 10,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 34,
+  "student_id": 10,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 35,
+  "student_id": 10,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 36,
+  "student_id": 10,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 37,
+  "student_id": 10,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 38,
+  "student_id": 10,
+  "date": "2026-11-27",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 39,
+  "student_id": 10,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 40,
+  "student_id": 10,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 41,
+  "student_id": 11,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 42,
+  "student_id": 11,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 43,
+  "student_id": 11,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 44,
+  "student_id": 11,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": "Пробіг 3 км без зупинки — особистий рекорд."
+ },
+ {
+  "id": 45,
+  "student_id": 11,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 46,
+  "student_id": 11,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 47,
+  "student_id": 11,
+  "date": "2026-09-16",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 48,
+  "student_id": 11,
+  "date": "2026-09-18",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 49,
+  "student_id": 11,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 50,
+  "student_id": 11,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 51,
+  "student_id": 11,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 52,
+  "student_id": 11,
+  "date": "2026-09-28",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 53,
+  "student_id": 11,
+  "date": "2026-09-30",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 54,
+  "student_id": 11,
+  "date": "2026-10-02",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 55,
+  "student_id": 11,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 56,
+  "student_id": 11,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 57,
+  "student_id": 11,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 58,
+  "student_id": 11,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 59,
+  "student_id": 11,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 60,
+  "student_id": 11,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 61,
+  "student_id": 11,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 62,
+  "student_id": 11,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 63,
+  "student_id": 11,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 64,
+  "student_id": 11,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": "Пробіг 3 км без зупинки — особистий рекорд."
+ },
+ {
+  "id": 65,
+  "student_id": 11,
+  "date": "2026-10-28",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 66,
+  "student_id": 11,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 67,
+  "student_id": 11,
+  "date": "2026-11-02",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 68,
+  "student_id": 11,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 69,
+  "student_id": 11,
+  "date": "2026-11-06",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 70,
+  "student_id": 11,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 71,
+  "student_id": 11,
+  "date": "2026-11-11",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 72,
+  "student_id": 11,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 73,
+  "student_id": 11,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 74,
+  "student_id": 11,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 75,
+  "student_id": 11,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 76,
+  "student_id": 11,
+  "date": "2026-11-23",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 77,
+  "student_id": 11,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 78,
+  "student_id": 11,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": "Нарешті тримає руки біля підборіддя весь раунд."
+ },
+ {
+  "id": 79,
+  "student_id": 11,
+  "date": "2026-11-30",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 80,
+  "student_id": 11,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 81,
+  "student_id": 12,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 82,
+  "student_id": 12,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 83,
+  "student_id": 12,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 84,
+  "student_id": 12,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 85,
+  "student_id": 12,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 86,
+  "student_id": 12,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 87,
+  "student_id": 12,
+  "date": "2026-09-16",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 88,
+  "student_id": 12,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 89,
+  "student_id": 12,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 90,
+  "student_id": 12,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 91,
+  "student_id": 12,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 92,
+  "student_id": 12,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": "Вперше чисто відпрацював серію 1-2-хук на лапах!"
+ },
+ {
+  "id": 93,
+  "student_id": 12,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 94,
+  "student_id": 12,
+  "date": "2026-10-02",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 95,
+  "student_id": 12,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 96,
+  "student_id": 12,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 97,
+  "student_id": 12,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 98,
+  "student_id": 12,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 99,
+  "student_id": 12,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 100,
+  "student_id": 12,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 101,
+  "student_id": 12,
+  "date": "2026-10-19",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 102,
+  "student_id": 12,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 103,
+  "student_id": 12,
+  "date": "2026-10-23",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 104,
+  "student_id": 12,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 105,
+  "student_id": 12,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 106,
+  "student_id": 12,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 107,
+  "student_id": 12,
+  "date": "2026-11-02",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 108,
+  "student_id": 12,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 109,
+  "student_id": 12,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 110,
+  "student_id": 12,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 111,
+  "student_id": 12,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 112,
+  "student_id": 12,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 113,
+  "student_id": 12,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 114,
+  "student_id": 12,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 115,
+  "student_id": 12,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 116,
+  "student_id": 12,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 117,
+  "student_id": 12,
+  "date": "2026-11-25",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 118,
+  "student_id": 12,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 119,
+  "student_id": 12,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 120,
+  "student_id": 12,
+  "date": "2026-12-02",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 121,
+  "student_id": 13,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 122,
+  "student_id": 13,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 123,
+  "student_id": 13,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 124,
+  "student_id": 13,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 125,
+  "student_id": 13,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 126,
+  "student_id": 13,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 127,
+  "student_id": 13,
+  "date": "2026-09-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 128,
+  "student_id": 13,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 129,
+  "student_id": 13,
+  "date": "2026-09-21",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 130,
+  "student_id": 13,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 131,
+  "student_id": 13,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 132,
+  "student_id": 13,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 133,
+  "student_id": 13,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 134,
+  "student_id": 13,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 135,
+  "student_id": 13,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 136,
+  "student_id": 13,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 137,
+  "student_id": 13,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 138,
+  "student_id": 13,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 139,
+  "student_id": 13,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 140,
+  "student_id": 13,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 141,
+  "student_id": 13,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 142,
+  "student_id": 13,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": "Вперше чисто відпрацював серію 1-2-хук на лапах!"
+ },
+ {
+  "id": 143,
+  "student_id": 13,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 144,
+  "student_id": 13,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 145,
+  "student_id": 13,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 146,
+  "student_id": 13,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 147,
+  "student_id": 13,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 148,
+  "student_id": 13,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": "Пробіг 3 км без зупинки — особистий рекорд."
+ },
+ {
+  "id": 149,
+  "student_id": 13,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 150,
+  "student_id": 13,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 151,
+  "student_id": 13,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 152,
+  "student_id": 13,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 153,
+  "student_id": 13,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 154,
+  "student_id": 13,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 155,
+  "student_id": 13,
+  "date": "2026-11-20",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 156,
+  "student_id": 13,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 157,
+  "student_id": 13,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 158,
+  "student_id": 13,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 159,
+  "student_id": 13,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 160,
+  "student_id": 13,
+  "date": "2026-12-02",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 161,
+  "student_id": 14,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 162,
+  "student_id": 14,
+  "date": "2026-09-04",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 163,
+  "student_id": 14,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 164,
+  "student_id": 14,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 165,
+  "student_id": 14,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": "Допомагав молодшим з розминкою — молодець."
+ },
+ {
+  "id": 166,
+  "student_id": 14,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": "Допомагав молодшим з розминкою — молодець."
+ },
+ {
+  "id": 167,
+  "student_id": 14,
+  "date": "2026-09-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 168,
+  "student_id": 14,
+  "date": "2026-09-18",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 169,
+  "student_id": 14,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 170,
+  "student_id": 14,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 171,
+  "student_id": 14,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 172,
+  "student_id": 14,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 173,
+  "student_id": 14,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 174,
+  "student_id": 14,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 175,
+  "student_id": 14,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 176,
+  "student_id": 14,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 177,
+  "student_id": 14,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 178,
+  "student_id": 14,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 179,
+  "student_id": 14,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 180,
+  "student_id": 14,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 181,
+  "student_id": 14,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 182,
+  "student_id": 14,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 183,
+  "student_id": 14,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 184,
+  "student_id": 14,
+  "date": "2026-10-26",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 185,
+  "student_id": 14,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 186,
+  "student_id": 14,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 187,
+  "student_id": 14,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 188,
+  "student_id": 14,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 189,
+  "student_id": 14,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 190,
+  "student_id": 14,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 191,
+  "student_id": 14,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 192,
+  "student_id": 14,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 193,
+  "student_id": 14,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 194,
+  "student_id": 14,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 195,
+  "student_id": 14,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 196,
+  "student_id": 14,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 197,
+  "student_id": 14,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 198,
+  "student_id": 14,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 199,
+  "student_id": 14,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 200,
+  "student_id": 14,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 201,
+  "student_id": 15,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 202,
+  "student_id": 15,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 203,
+  "student_id": 15,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 204,
+  "student_id": 15,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 205,
+  "student_id": 15,
+  "date": "2026-09-11",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 206,
+  "student_id": 15,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 207,
+  "student_id": 15,
+  "date": "2026-09-16",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 208,
+  "student_id": 15,
+  "date": "2026-09-18",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 209,
+  "student_id": 15,
+  "date": "2026-09-21",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 210,
+  "student_id": 15,
+  "date": "2026-09-23",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 211,
+  "student_id": 15,
+  "date": "2026-09-25",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 212,
+  "student_id": 15,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 213,
+  "student_id": 15,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 214,
+  "student_id": 15,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 215,
+  "student_id": 15,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 216,
+  "student_id": 15,
+  "date": "2026-10-07",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 217,
+  "student_id": 15,
+  "date": "2026-10-09",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 218,
+  "student_id": 15,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": "Пробіг 3 км без зупинки — особистий рекорд."
+ },
+ {
+  "id": 219,
+  "student_id": 15,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 220,
+  "student_id": 15,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 221,
+  "student_id": 15,
+  "date": "2026-10-19",
+  "status": "absent",
+  "note": "Хворіє, мама попередила"
+ },
+ {
+  "id": 222,
+  "student_id": 15,
+  "date": "2026-10-21",
+  "status": "absent",
+  "note": "Хворіє, мама попередила"
+ },
+ {
+  "id": 223,
+  "student_id": 15,
+  "date": "2026-10-23",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 224,
+  "student_id": 15,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 225,
+  "student_id": 15,
+  "date": "2026-10-28",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 226,
+  "student_id": 15,
+  "date": "2026-10-30",
+  "status": "absent",
+  "note": "Хворіє, мама попередила"
+ },
+ {
+  "id": 227,
+  "student_id": 15,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 228,
+  "student_id": 15,
+  "date": "2026-11-04",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 229,
+  "student_id": 15,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 230,
+  "student_id": 15,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 231,
+  "student_id": 15,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 232,
+  "student_id": 15,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 233,
+  "student_id": 15,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 234,
+  "student_id": 15,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 235,
+  "student_id": 15,
+  "date": "2026-11-20",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 236,
+  "student_id": 15,
+  "date": "2026-11-23",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 237,
+  "student_id": 15,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": "Нарешті тримає руки біля підборіддя весь раунд."
+ },
+ {
+  "id": 238,
+  "student_id": 15,
+  "date": "2026-11-27",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 239,
+  "student_id": 15,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 240,
+  "student_id": 15,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 241,
+  "student_id": 16,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 242,
+  "student_id": 16,
+  "date": "2026-09-04",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 243,
+  "student_id": 16,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 244,
+  "student_id": 16,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 245,
+  "student_id": 16,
+  "date": "2026-09-11",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 246,
+  "student_id": 16,
+  "date": "2026-09-14",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 247,
+  "student_id": 16,
+  "date": "2026-09-16",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 248,
+  "student_id": 16,
+  "date": "2026-09-18",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 249,
+  "student_id": 16,
+  "date": "2026-09-21",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 250,
+  "student_id": 16,
+  "date": "2026-09-23",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 251,
+  "student_id": 16,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 252,
+  "student_id": 16,
+  "date": "2026-09-28",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 253,
+  "student_id": 16,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 254,
+  "student_id": 16,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 255,
+  "student_id": 16,
+  "date": "2026-10-05",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 256,
+  "student_id": 16,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 257,
+  "student_id": 16,
+  "date": "2026-10-09",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 258,
+  "student_id": 16,
+  "date": "2026-10-12",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 259,
+  "student_id": 16,
+  "date": "2026-10-14",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 260,
+  "student_id": 16,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 261,
+  "student_id": 16,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 262,
+  "student_id": 16,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 263,
+  "student_id": 16,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 264,
+  "student_id": 16,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 265,
+  "student_id": 16,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 266,
+  "student_id": 16,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 267,
+  "student_id": 16,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 268,
+  "student_id": 16,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 269,
+  "student_id": 16,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 270,
+  "student_id": 16,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 271,
+  "student_id": 16,
+  "date": "2026-11-11",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 272,
+  "student_id": 16,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 273,
+  "student_id": 16,
+  "date": "2026-11-16",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 274,
+  "student_id": 16,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 275,
+  "student_id": 16,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 276,
+  "student_id": 16,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 277,
+  "student_id": 16,
+  "date": "2026-11-25",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 278,
+  "student_id": 16,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 279,
+  "student_id": 16,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 280,
+  "student_id": 16,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 281,
+  "student_id": 17,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 282,
+  "student_id": 17,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 283,
+  "student_id": 17,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 284,
+  "student_id": 17,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 285,
+  "student_id": 17,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 286,
+  "student_id": 17,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 287,
+  "student_id": 17,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 288,
+  "student_id": 17,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 289,
+  "student_id": 17,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 290,
+  "student_id": 17,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 291,
+  "student_id": 17,
+  "date": "2026-10-28",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 292,
+  "student_id": 17,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 293,
+  "student_id": 17,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 294,
+  "student_id": 17,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 295,
+  "student_id": 17,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 296,
+  "student_id": 17,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 297,
+  "student_id": 17,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 298,
+  "student_id": 17,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 299,
+  "student_id": 17,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 300,
+  "student_id": 17,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 301,
+  "student_id": 17,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 302,
+  "student_id": 17,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 303,
+  "student_id": 17,
+  "date": "2026-11-25",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 304,
+  "student_id": 17,
+  "date": "2026-11-27",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 305,
+  "student_id": 17,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 306,
+  "student_id": 17,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 307,
+  "student_id": 18,
+  "date": "2026-09-01",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 308,
+  "student_id": 18,
+  "date": "2026-09-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 309,
+  "student_id": 18,
+  "date": "2026-09-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 310,
+  "student_id": 18,
+  "date": "2026-09-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 311,
+  "student_id": 18,
+  "date": "2026-09-10",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 312,
+  "student_id": 18,
+  "date": "2026-09-12",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 313,
+  "student_id": 18,
+  "date": "2026-09-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 314,
+  "student_id": 18,
+  "date": "2026-09-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 315,
+  "student_id": 18,
+  "date": "2026-09-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 316,
+  "student_id": 18,
+  "date": "2026-09-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 317,
+  "student_id": 18,
+  "date": "2026-09-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 318,
+  "student_id": 18,
+  "date": "2026-09-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 319,
+  "student_id": 18,
+  "date": "2026-09-29",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 320,
+  "student_id": 18,
+  "date": "2026-10-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 321,
+  "student_id": 18,
+  "date": "2026-10-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 322,
+  "student_id": 18,
+  "date": "2026-10-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 323,
+  "student_id": 18,
+  "date": "2026-10-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 324,
+  "student_id": 18,
+  "date": "2026-10-13",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 325,
+  "student_id": 18,
+  "date": "2026-10-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 326,
+  "student_id": 18,
+  "date": "2026-10-17",
+  "status": "present",
+  "note": "Пробіг 3 км без зупинки — особистий рекорд."
+ },
+ {
+  "id": 327,
+  "student_id": 18,
+  "date": "2026-10-20",
+  "status": "absent",
+  "note": "Хворіє, мама попередила"
+ },
+ {
+  "id": 328,
+  "student_id": 18,
+  "date": "2026-10-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 329,
+  "student_id": 18,
+  "date": "2026-10-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 330,
+  "student_id": 18,
+  "date": "2026-10-27",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 331,
+  "student_id": 18,
+  "date": "2026-10-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 332,
+  "student_id": 18,
+  "date": "2026-10-31",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 333,
+  "student_id": 18,
+  "date": "2026-11-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 334,
+  "student_id": 18,
+  "date": "2026-11-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 335,
+  "student_id": 18,
+  "date": "2026-11-07",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 336,
+  "student_id": 18,
+  "date": "2026-11-10",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 337,
+  "student_id": 18,
+  "date": "2026-11-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 338,
+  "student_id": 18,
+  "date": "2026-11-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 339,
+  "student_id": 18,
+  "date": "2026-11-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 340,
+  "student_id": 18,
+  "date": "2026-11-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 341,
+  "student_id": 18,
+  "date": "2026-11-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 342,
+  "student_id": 18,
+  "date": "2026-11-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 343,
+  "student_id": 18,
+  "date": "2026-11-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 344,
+  "student_id": 18,
+  "date": "2026-11-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 345,
+  "student_id": 18,
+  "date": "2026-12-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 346,
+  "student_id": 18,
+  "date": "2026-12-03",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 347,
+  "student_id": 19,
+  "date": "2026-09-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 348,
+  "student_id": 19,
+  "date": "2026-09-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 349,
+  "student_id": 19,
+  "date": "2026-09-05",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 350,
+  "student_id": 19,
+  "date": "2026-09-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 351,
+  "student_id": 19,
+  "date": "2026-09-10",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 352,
+  "student_id": 19,
+  "date": "2026-09-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 353,
+  "student_id": 19,
+  "date": "2026-09-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 354,
+  "student_id": 19,
+  "date": "2026-09-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 355,
+  "student_id": 19,
+  "date": "2026-09-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 356,
+  "student_id": 19,
+  "date": "2026-09-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 357,
+  "student_id": 19,
+  "date": "2026-09-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 358,
+  "student_id": 19,
+  "date": "2026-09-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 359,
+  "student_id": 19,
+  "date": "2026-09-29",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 360,
+  "student_id": 19,
+  "date": "2026-10-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 361,
+  "student_id": 19,
+  "date": "2026-10-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 362,
+  "student_id": 19,
+  "date": "2026-10-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 363,
+  "student_id": 19,
+  "date": "2026-10-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 364,
+  "student_id": 19,
+  "date": "2026-10-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 365,
+  "student_id": 19,
+  "date": "2026-10-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 366,
+  "student_id": 19,
+  "date": "2026-10-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 367,
+  "student_id": 19,
+  "date": "2026-10-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 368,
+  "student_id": 19,
+  "date": "2026-10-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 369,
+  "student_id": 19,
+  "date": "2026-10-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 370,
+  "student_id": 19,
+  "date": "2026-10-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 371,
+  "student_id": 19,
+  "date": "2026-10-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 372,
+  "student_id": 19,
+  "date": "2026-10-31",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 373,
+  "student_id": 19,
+  "date": "2026-11-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 374,
+  "student_id": 19,
+  "date": "2026-11-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 375,
+  "student_id": 19,
+  "date": "2026-11-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 376,
+  "student_id": 19,
+  "date": "2026-11-10",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 377,
+  "student_id": 19,
+  "date": "2026-11-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 378,
+  "student_id": 19,
+  "date": "2026-11-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 379,
+  "student_id": 19,
+  "date": "2026-11-17",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 380,
+  "student_id": 19,
+  "date": "2026-11-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 381,
+  "student_id": 19,
+  "date": "2026-11-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 382,
+  "student_id": 19,
+  "date": "2026-11-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 383,
+  "student_id": 19,
+  "date": "2026-11-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 384,
+  "student_id": 19,
+  "date": "2026-11-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 385,
+  "student_id": 19,
+  "date": "2026-12-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 386,
+  "student_id": 19,
+  "date": "2026-12-03",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 387,
+  "student_id": 20,
+  "date": "2026-09-01",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 388,
+  "student_id": 20,
+  "date": "2026-09-03",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 389,
+  "student_id": 20,
+  "date": "2026-09-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 390,
+  "student_id": 20,
+  "date": "2026-09-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 391,
+  "student_id": 20,
+  "date": "2026-09-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 392,
+  "student_id": 20,
+  "date": "2026-09-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 393,
+  "student_id": 20,
+  "date": "2026-09-15",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 394,
+  "student_id": 20,
+  "date": "2026-09-17",
+  "status": "present",
+  "note": "Нарешті тримає руки біля підборіддя весь раунд."
+ },
+ {
+  "id": 395,
+  "student_id": 20,
+  "date": "2026-09-19",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 396,
+  "student_id": 20,
+  "date": "2026-09-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 397,
+  "student_id": 20,
+  "date": "2026-09-24",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 398,
+  "student_id": 20,
+  "date": "2026-09-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 399,
+  "student_id": 20,
+  "date": "2026-09-29",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 400,
+  "student_id": 20,
+  "date": "2026-10-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 401,
+  "student_id": 20,
+  "date": "2026-10-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 402,
+  "student_id": 20,
+  "date": "2026-10-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 403,
+  "student_id": 20,
+  "date": "2026-10-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 404,
+  "student_id": 20,
+  "date": "2026-10-13",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 405,
+  "student_id": 20,
+  "date": "2026-10-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 406,
+  "student_id": 20,
+  "date": "2026-10-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 407,
+  "student_id": 20,
+  "date": "2026-10-20",
+  "status": "present",
+  "note": "Пробіг 3 км без зупинки — особистий рекорд."
+ },
+ {
+  "id": 408,
+  "student_id": 20,
+  "date": "2026-10-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 409,
+  "student_id": 20,
+  "date": "2026-10-24",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 410,
+  "student_id": 20,
+  "date": "2026-10-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 411,
+  "student_id": 20,
+  "date": "2026-10-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 412,
+  "student_id": 20,
+  "date": "2026-10-31",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 413,
+  "student_id": 20,
+  "date": "2026-11-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 414,
+  "student_id": 20,
+  "date": "2026-11-05",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 415,
+  "student_id": 20,
+  "date": "2026-11-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 416,
+  "student_id": 20,
+  "date": "2026-11-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 417,
+  "student_id": 20,
+  "date": "2026-11-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 418,
+  "student_id": 20,
+  "date": "2026-11-14",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 419,
+  "student_id": 20,
+  "date": "2026-11-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 420,
+  "student_id": 20,
+  "date": "2026-11-19",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 421,
+  "student_id": 20,
+  "date": "2026-11-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 422,
+  "student_id": 20,
+  "date": "2026-11-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 423,
+  "student_id": 20,
+  "date": "2026-11-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 424,
+  "student_id": 20,
+  "date": "2026-11-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 425,
+  "student_id": 20,
+  "date": "2026-12-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 426,
+  "student_id": 20,
+  "date": "2026-12-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 427,
+  "student_id": 22,
+  "date": "2026-09-01",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 428,
+  "student_id": 22,
+  "date": "2026-09-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 429,
+  "student_id": 22,
+  "date": "2026-09-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 430,
+  "student_id": 22,
+  "date": "2026-09-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 431,
+  "student_id": 22,
+  "date": "2026-09-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 432,
+  "student_id": 22,
+  "date": "2026-09-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 433,
+  "student_id": 22,
+  "date": "2026-09-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 434,
+  "student_id": 22,
+  "date": "2026-09-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 435,
+  "student_id": 22,
+  "date": "2026-09-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 436,
+  "student_id": 22,
+  "date": "2026-09-22",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 437,
+  "student_id": 22,
+  "date": "2026-09-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 438,
+  "student_id": 22,
+  "date": "2026-09-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 439,
+  "student_id": 22,
+  "date": "2026-09-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 440,
+  "student_id": 22,
+  "date": "2026-10-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 441,
+  "student_id": 22,
+  "date": "2026-10-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 442,
+  "student_id": 22,
+  "date": "2026-10-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 443,
+  "student_id": 22,
+  "date": "2026-10-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 444,
+  "student_id": 22,
+  "date": "2026-10-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 445,
+  "student_id": 22,
+  "date": "2026-10-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 446,
+  "student_id": 22,
+  "date": "2026-10-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 447,
+  "student_id": 22,
+  "date": "2026-10-20",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 448,
+  "student_id": 22,
+  "date": "2026-10-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 449,
+  "student_id": 22,
+  "date": "2026-10-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 450,
+  "student_id": 22,
+  "date": "2026-10-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 451,
+  "student_id": 22,
+  "date": "2026-10-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 452,
+  "student_id": 22,
+  "date": "2026-10-31",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 453,
+  "student_id": 22,
+  "date": "2026-11-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 454,
+  "student_id": 22,
+  "date": "2026-11-05",
+  "status": "absent",
+  "note": "Хворіє, мама попередила"
+ },
+ {
+  "id": 455,
+  "student_id": 22,
+  "date": "2026-11-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 456,
+  "student_id": 22,
+  "date": "2026-11-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 457,
+  "student_id": 22,
+  "date": "2026-11-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 458,
+  "student_id": 22,
+  "date": "2026-11-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 459,
+  "student_id": 22,
+  "date": "2026-11-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 460,
+  "student_id": 22,
+  "date": "2026-11-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 461,
+  "student_id": 22,
+  "date": "2026-11-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 462,
+  "student_id": 22,
+  "date": "2026-11-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 463,
+  "student_id": 22,
+  "date": "2026-11-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 464,
+  "student_id": 22,
+  "date": "2026-11-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 465,
+  "student_id": 22,
+  "date": "2026-12-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 466,
+  "student_id": 22,
+  "date": "2026-12-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 467,
+  "student_id": 23,
+  "date": "2026-09-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 468,
+  "student_id": 23,
+  "date": "2026-09-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 469,
+  "student_id": 23,
+  "date": "2026-09-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 470,
+  "student_id": 23,
+  "date": "2026-09-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 471,
+  "student_id": 23,
+  "date": "2026-09-10",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 472,
+  "student_id": 23,
+  "date": "2026-09-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 473,
+  "student_id": 23,
+  "date": "2026-09-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 474,
+  "student_id": 23,
+  "date": "2026-09-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 475,
+  "student_id": 23,
+  "date": "2026-09-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 476,
+  "student_id": 23,
+  "date": "2026-09-22",
+  "status": "present",
+  "note": "Відмінна робота ніг, рухався по колу без помилок."
+ },
+ {
+  "id": 477,
+  "student_id": 23,
+  "date": "2026-09-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 478,
+  "student_id": 23,
+  "date": "2026-09-26",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 479,
+  "student_id": 23,
+  "date": "2026-09-29",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 480,
+  "student_id": 23,
+  "date": "2026-10-03",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 481,
+  "student_id": 23,
+  "date": "2026-10-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 482,
+  "student_id": 23,
+  "date": "2026-10-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 483,
+  "student_id": 23,
+  "date": "2026-10-10",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 484,
+  "student_id": 23,
+  "date": "2026-10-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 485,
+  "student_id": 23,
+  "date": "2026-10-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 486,
+  "student_id": 23,
+  "date": "2026-10-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 487,
+  "student_id": 23,
+  "date": "2026-10-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 488,
+  "student_id": 23,
+  "date": "2026-10-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 489,
+  "student_id": 23,
+  "date": "2026-10-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 490,
+  "student_id": 23,
+  "date": "2026-10-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 491,
+  "student_id": 23,
+  "date": "2026-10-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 492,
+  "student_id": 23,
+  "date": "2026-10-31",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 493,
+  "student_id": 23,
+  "date": "2026-11-03",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 494,
+  "student_id": 23,
+  "date": "2026-11-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 495,
+  "student_id": 23,
+  "date": "2026-11-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 496,
+  "student_id": 23,
+  "date": "2026-11-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 497,
+  "student_id": 23,
+  "date": "2026-11-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 498,
+  "student_id": 23,
+  "date": "2026-11-14",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 499,
+  "student_id": 23,
+  "date": "2026-11-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 500,
+  "student_id": 23,
+  "date": "2026-11-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 501,
+  "student_id": 23,
+  "date": "2026-11-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 502,
+  "student_id": 23,
+  "date": "2026-11-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 503,
+  "student_id": 23,
+  "date": "2026-11-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 504,
+  "student_id": 23,
+  "date": "2026-11-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 505,
+  "student_id": 23,
+  "date": "2026-12-01",
+  "status": "present",
+  "note": "Допомагав молодшим з розминкою — молодець."
+ },
+ {
+  "id": 506,
+  "student_id": 23,
+  "date": "2026-12-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 507,
+  "student_id": 24,
+  "date": "2026-09-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 508,
+  "student_id": 24,
+  "date": "2026-09-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 509,
+  "student_id": 24,
+  "date": "2026-09-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 510,
+  "student_id": 24,
+  "date": "2026-09-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 511,
+  "student_id": 24,
+  "date": "2026-09-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 512,
+  "student_id": 24,
+  "date": "2026-09-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 513,
+  "student_id": 24,
+  "date": "2026-09-15",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 514,
+  "student_id": 24,
+  "date": "2026-09-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 515,
+  "student_id": 24,
+  "date": "2026-09-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 516,
+  "student_id": 24,
+  "date": "2026-09-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 517,
+  "student_id": 24,
+  "date": "2026-09-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 518,
+  "student_id": 24,
+  "date": "2026-09-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 519,
+  "student_id": 24,
+  "date": "2026-09-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 520,
+  "student_id": 24,
+  "date": "2026-10-03",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 521,
+  "student_id": 24,
+  "date": "2026-10-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 522,
+  "student_id": 24,
+  "date": "2026-10-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 523,
+  "student_id": 24,
+  "date": "2026-10-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 524,
+  "student_id": 24,
+  "date": "2026-10-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 525,
+  "student_id": 24,
+  "date": "2026-10-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 526,
+  "student_id": 24,
+  "date": "2026-10-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 527,
+  "student_id": 24,
+  "date": "2026-10-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 528,
+  "student_id": 24,
+  "date": "2026-10-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 529,
+  "student_id": 24,
+  "date": "2026-10-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 530,
+  "student_id": 24,
+  "date": "2026-10-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 531,
+  "student_id": 24,
+  "date": "2026-10-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 532,
+  "student_id": 24,
+  "date": "2026-10-31",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 533,
+  "student_id": 24,
+  "date": "2026-11-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 534,
+  "student_id": 24,
+  "date": "2026-11-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 535,
+  "student_id": 24,
+  "date": "2026-11-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 536,
+  "student_id": 24,
+  "date": "2026-11-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 537,
+  "student_id": 24,
+  "date": "2026-11-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 538,
+  "student_id": 24,
+  "date": "2026-11-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 539,
+  "student_id": 24,
+  "date": "2026-11-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 540,
+  "student_id": 24,
+  "date": "2026-11-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 541,
+  "student_id": 24,
+  "date": "2026-11-21",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 542,
+  "student_id": 24,
+  "date": "2026-11-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 543,
+  "student_id": 24,
+  "date": "2026-11-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 544,
+  "student_id": 24,
+  "date": "2026-11-28",
+  "status": "present",
+  "note": "Допомагав молодшим з розминкою — молодець."
+ },
+ {
+  "id": 545,
+  "student_id": 24,
+  "date": "2026-12-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 546,
+  "student_id": 24,
+  "date": "2026-12-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 547,
+  "student_id": 25,
+  "date": "2026-09-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 548,
+  "student_id": 25,
+  "date": "2026-09-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 549,
+  "student_id": 25,
+  "date": "2026-09-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 550,
+  "student_id": 25,
+  "date": "2026-09-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 551,
+  "student_id": 25,
+  "date": "2026-09-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 552,
+  "student_id": 25,
+  "date": "2026-09-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 553,
+  "student_id": 25,
+  "date": "2026-09-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 554,
+  "student_id": 25,
+  "date": "2026-09-17",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 555,
+  "student_id": 25,
+  "date": "2026-09-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 556,
+  "student_id": 25,
+  "date": "2026-09-22",
+  "status": "present",
+  "note": "Нарешті тримає руки біля підборіддя весь раунд."
+ },
+ {
+  "id": 557,
+  "student_id": 25,
+  "date": "2026-09-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 558,
+  "student_id": 25,
+  "date": "2026-09-26",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 559,
+  "student_id": 25,
+  "date": "2026-09-29",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 560,
+  "student_id": 25,
+  "date": "2026-10-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 561,
+  "student_id": 25,
+  "date": "2026-10-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 562,
+  "student_id": 25,
+  "date": "2026-10-08",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 563,
+  "student_id": 25,
+  "date": "2026-10-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 564,
+  "student_id": 25,
+  "date": "2026-10-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 565,
+  "student_id": 25,
+  "date": "2026-10-15",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 566,
+  "student_id": 25,
+  "date": "2026-10-17",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 567,
+  "student_id": 25,
+  "date": "2026-10-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 568,
+  "student_id": 25,
+  "date": "2026-10-22",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 569,
+  "student_id": 25,
+  "date": "2026-10-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 570,
+  "student_id": 25,
+  "date": "2026-10-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 571,
+  "student_id": 25,
+  "date": "2026-10-29",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 572,
+  "student_id": 25,
+  "date": "2026-10-31",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 573,
+  "student_id": 25,
+  "date": "2026-11-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 574,
+  "student_id": 25,
+  "date": "2026-11-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 575,
+  "student_id": 25,
+  "date": "2026-11-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 576,
+  "student_id": 25,
+  "date": "2026-11-10",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 577,
+  "student_id": 25,
+  "date": "2026-11-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 578,
+  "student_id": 25,
+  "date": "2026-11-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 579,
+  "student_id": 25,
+  "date": "2026-11-17",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 580,
+  "student_id": 25,
+  "date": "2026-11-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 581,
+  "student_id": 25,
+  "date": "2026-11-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 582,
+  "student_id": 25,
+  "date": "2026-11-24",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 583,
+  "student_id": 25,
+  "date": "2026-11-26",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 584,
+  "student_id": 25,
+  "date": "2026-11-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 585,
+  "student_id": 25,
+  "date": "2026-12-01",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 586,
+  "student_id": 25,
+  "date": "2026-12-03",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 587,
+  "student_id": 26,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 588,
+  "student_id": 26,
+  "date": "2026-09-04",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 589,
+  "student_id": 26,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 590,
+  "student_id": 26,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 591,
+  "student_id": 26,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 592,
+  "student_id": 26,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 593,
+  "student_id": 26,
+  "date": "2026-09-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 594,
+  "student_id": 26,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 595,
+  "student_id": 26,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 596,
+  "student_id": 26,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 597,
+  "student_id": 26,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 598,
+  "student_id": 26,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 599,
+  "student_id": 26,
+  "date": "2026-09-30",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 600,
+  "student_id": 26,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 601,
+  "student_id": 26,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 602,
+  "student_id": 26,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 603,
+  "student_id": 26,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 604,
+  "student_id": 26,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 605,
+  "student_id": 26,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 606,
+  "student_id": 26,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": "Перший спаринг — тримався впевнено."
+ },
+ {
+  "id": 607,
+  "student_id": 26,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 608,
+  "student_id": 26,
+  "date": "2026-10-21",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 609,
+  "student_id": 26,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 610,
+  "student_id": 26,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 611,
+  "student_id": 26,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": "Пробіг 3 км без зупинки — особистий рекорд."
+ },
+ {
+  "id": 612,
+  "student_id": 26,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 613,
+  "student_id": 26,
+  "date": "2026-11-02",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 614,
+  "student_id": 26,
+  "date": "2026-11-04",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 615,
+  "student_id": 26,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 616,
+  "student_id": 26,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 617,
+  "student_id": 26,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 618,
+  "student_id": 26,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 619,
+  "student_id": 26,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 620,
+  "student_id": 26,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 621,
+  "student_id": 26,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 622,
+  "student_id": 26,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 623,
+  "student_id": 26,
+  "date": "2026-11-25",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 624,
+  "student_id": 26,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 625,
+  "student_id": 26,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 626,
+  "student_id": 26,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 627,
+  "student_id": 27,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 628,
+  "student_id": 27,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 629,
+  "student_id": 27,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 630,
+  "student_id": 27,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 631,
+  "student_id": 27,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 632,
+  "student_id": 27,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 633,
+  "student_id": 27,
+  "date": "2026-09-16",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 634,
+  "student_id": 27,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 635,
+  "student_id": 27,
+  "date": "2026-09-21",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 636,
+  "student_id": 27,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 637,
+  "student_id": 27,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 638,
+  "student_id": 27,
+  "date": "2026-09-28",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 639,
+  "student_id": 27,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 640,
+  "student_id": 27,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 641,
+  "student_id": 27,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 642,
+  "student_id": 27,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 643,
+  "student_id": 27,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 644,
+  "student_id": 27,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 645,
+  "student_id": 27,
+  "date": "2026-10-14",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 646,
+  "student_id": 27,
+  "date": "2026-10-16",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 647,
+  "student_id": 27,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 648,
+  "student_id": 27,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 649,
+  "student_id": 27,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 650,
+  "student_id": 27,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 651,
+  "student_id": 27,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 652,
+  "student_id": 27,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 653,
+  "student_id": 27,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 654,
+  "student_id": 27,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 655,
+  "student_id": 27,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 656,
+  "student_id": 27,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 657,
+  "student_id": 27,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 658,
+  "student_id": 27,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 659,
+  "student_id": 27,
+  "date": "2026-11-16",
+  "status": "absent",
+  "note": "Змагання зі шкільної олімпіади"
+ },
+ {
+  "id": 660,
+  "student_id": 27,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 661,
+  "student_id": 27,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 662,
+  "student_id": 27,
+  "date": "2026-11-23",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 663,
+  "student_id": 27,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 664,
+  "student_id": 27,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 665,
+  "student_id": 27,
+  "date": "2026-11-30",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 666,
+  "student_id": 27,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 667,
+  "student_id": 28,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 668,
+  "student_id": 28,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 669,
+  "student_id": 28,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": "Вперше чисто відпрацював серію 1-2-хук на лапах!"
+ },
+ {
+  "id": 670,
+  "student_id": 28,
+  "date": "2026-09-09",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 671,
+  "student_id": 28,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 672,
+  "student_id": 28,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 673,
+  "student_id": 28,
+  "date": "2026-09-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 674,
+  "student_id": 28,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 675,
+  "student_id": 28,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": "Допомагав молодшим з розминкою — молодець."
+ },
+ {
+  "id": 676,
+  "student_id": 28,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 677,
+  "student_id": 28,
+  "date": "2026-09-25",
+  "status": "absent",
+  "note": "Хворіє, мама попередила"
+ },
+ {
+  "id": 678,
+  "student_id": 28,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 679,
+  "student_id": 28,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 680,
+  "student_id": 28,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 681,
+  "student_id": 28,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 682,
+  "student_id": 28,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 683,
+  "student_id": 28,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 684,
+  "student_id": 28,
+  "date": "2026-10-12",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 685,
+  "student_id": 28,
+  "date": "2026-10-14",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 686,
+  "student_id": 28,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 687,
+  "student_id": 28,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 688,
+  "student_id": 28,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 689,
+  "student_id": 28,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 690,
+  "student_id": 28,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 691,
+  "student_id": 28,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 692,
+  "student_id": 28,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 693,
+  "student_id": 28,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 694,
+  "student_id": 28,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 695,
+  "student_id": 28,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 696,
+  "student_id": 28,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 697,
+  "student_id": 28,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 698,
+  "student_id": 28,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 699,
+  "student_id": 28,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 700,
+  "student_id": 28,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 701,
+  "student_id": 28,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 702,
+  "student_id": 28,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 703,
+  "student_id": 28,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 704,
+  "student_id": 28,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 705,
+  "student_id": 28,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 706,
+  "student_id": 28,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 707,
+  "student_id": 29,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 708,
+  "student_id": 29,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 709,
+  "student_id": 29,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 710,
+  "student_id": 29,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 711,
+  "student_id": 29,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 712,
+  "student_id": 29,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 713,
+  "student_id": 29,
+  "date": "2026-09-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 714,
+  "student_id": 29,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 715,
+  "student_id": 29,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 716,
+  "student_id": 29,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 717,
+  "student_id": 29,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 718,
+  "student_id": 29,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 719,
+  "student_id": 29,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 720,
+  "student_id": 29,
+  "date": "2026-10-02",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 721,
+  "student_id": 29,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 722,
+  "student_id": 29,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 723,
+  "student_id": 29,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 724,
+  "student_id": 29,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 725,
+  "student_id": 29,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": "Відмінна робота ніг, рухався по колу без помилок."
+ },
+ {
+  "id": 726,
+  "student_id": 29,
+  "date": "2026-10-16",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 727,
+  "student_id": 29,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 728,
+  "student_id": 29,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 729,
+  "student_id": 29,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 730,
+  "student_id": 29,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 731,
+  "student_id": 29,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 732,
+  "student_id": 29,
+  "date": "2026-10-30",
+  "status": "absent_no_reason",
+  "note": ""
+ },
+ {
+  "id": 733,
+  "student_id": 29,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 734,
+  "student_id": 29,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 735,
+  "student_id": 29,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 736,
+  "student_id": 29,
+  "date": "2026-11-09",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 737,
+  "student_id": 29,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 738,
+  "student_id": 29,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 739,
+  "student_id": 29,
+  "date": "2026-11-16",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 740,
+  "student_id": 29,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 741,
+  "student_id": 29,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 742,
+  "student_id": 29,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": "Відмінна робота ніг, рухався по колу без помилок."
+ },
+ {
+  "id": 743,
+  "student_id": 29,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 744,
+  "student_id": 29,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 745,
+  "student_id": 29,
+  "date": "2026-11-30",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 746,
+  "student_id": 29,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 747,
+  "student_id": 30,
+  "date": "2026-09-02",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 748,
+  "student_id": 30,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 749,
+  "student_id": 30,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 750,
+  "student_id": 30,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 751,
+  "student_id": 30,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 752,
+  "student_id": 30,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 753,
+  "student_id": 30,
+  "date": "2026-09-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 754,
+  "student_id": 30,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 755,
+  "student_id": 30,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 756,
+  "student_id": 30,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 757,
+  "student_id": 30,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 758,
+  "student_id": 30,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 759,
+  "student_id": 30,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 760,
+  "student_id": 30,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 761,
+  "student_id": 30,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 762,
+  "student_id": 30,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 763,
+  "student_id": 30,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 764,
+  "student_id": 30,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 765,
+  "student_id": 30,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 766,
+  "student_id": 30,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 767,
+  "student_id": 30,
+  "date": "2026-10-19",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 768,
+  "student_id": 30,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 769,
+  "student_id": 30,
+  "date": "2026-10-23",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 770,
+  "student_id": 30,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": "Пробіг 3 км без зупинки — особистий рекорд."
+ },
+ {
+  "id": 771,
+  "student_id": 30,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 772,
+  "student_id": 30,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 773,
+  "student_id": 30,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 774,
+  "student_id": 30,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 775,
+  "student_id": 30,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 776,
+  "student_id": 30,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 777,
+  "student_id": 30,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 778,
+  "student_id": 30,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 779,
+  "student_id": 30,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 780,
+  "student_id": 30,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 781,
+  "student_id": 30,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 782,
+  "student_id": 30,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 783,
+  "student_id": 30,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 784,
+  "student_id": 30,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 785,
+  "student_id": 30,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 786,
+  "student_id": 30,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 787,
+  "student_id": 31,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 788,
+  "student_id": 31,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 789,
+  "student_id": 31,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 790,
+  "student_id": 31,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 791,
+  "student_id": 31,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 792,
+  "student_id": 31,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 793,
+  "student_id": 31,
+  "date": "2026-09-16",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 794,
+  "student_id": 31,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 795,
+  "student_id": 31,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 796,
+  "student_id": 31,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 797,
+  "student_id": 31,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 798,
+  "student_id": 31,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 799,
+  "student_id": 31,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 800,
+  "student_id": 31,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 801,
+  "student_id": 31,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 802,
+  "student_id": 31,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 803,
+  "student_id": 31,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 804,
+  "student_id": 31,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 805,
+  "student_id": 31,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 806,
+  "student_id": 31,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 807,
+  "student_id": 31,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 808,
+  "student_id": 31,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 809,
+  "student_id": 31,
+  "date": "2026-10-23",
+  "status": "absent",
+  "note": ""
+ },
+ {
+  "id": 810,
+  "student_id": 31,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 811,
+  "student_id": 31,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 812,
+  "student_id": 31,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 813,
+  "student_id": 31,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 814,
+  "student_id": 31,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 815,
+  "student_id": 31,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 816,
+  "student_id": 31,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 817,
+  "student_id": 31,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 818,
+  "student_id": 31,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 819,
+  "student_id": 31,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 820,
+  "student_id": 31,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 821,
+  "student_id": 31,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 822,
+  "student_id": 31,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 823,
+  "student_id": 31,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 824,
+  "student_id": 31,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 825,
+  "student_id": 31,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 826,
+  "student_id": 31,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 827,
+  "student_id": 32,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 828,
+  "student_id": 32,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 829,
+  "student_id": 32,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 830,
+  "student_id": 32,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 831,
+  "student_id": 32,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 832,
+  "student_id": 32,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 833,
+  "student_id": 32,
+  "date": "2026-09-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 834,
+  "student_id": 32,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 835,
+  "student_id": 32,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 836,
+  "student_id": 32,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 837,
+  "student_id": 32,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 838,
+  "student_id": 32,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 839,
+  "student_id": 32,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 840,
+  "student_id": 32,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 841,
+  "student_id": 32,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 842,
+  "student_id": 32,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 843,
+  "student_id": 32,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 844,
+  "student_id": 32,
+  "date": "2026-10-12",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 845,
+  "student_id": 32,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 846,
+  "student_id": 32,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 847,
+  "student_id": 32,
+  "date": "2026-10-19",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 848,
+  "student_id": 32,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 849,
+  "student_id": 32,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 850,
+  "student_id": 32,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 851,
+  "student_id": 32,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 852,
+  "student_id": 32,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 853,
+  "student_id": 32,
+  "date": "2026-11-02",
+  "status": "absent",
+  "note": "Сімейні обставини"
+ },
+ {
+  "id": 854,
+  "student_id": 32,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 855,
+  "student_id": 32,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 856,
+  "student_id": 32,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 857,
+  "student_id": 32,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 858,
+  "student_id": 32,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 859,
+  "student_id": 32,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 860,
+  "student_id": 32,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 861,
+  "student_id": 32,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 862,
+  "student_id": 32,
+  "date": "2026-11-23",
+  "status": "absent_no_reason",
+  "note": "Батьки не відповідають на дзвінок"
+ },
+ {
+  "id": 863,
+  "student_id": 32,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 864,
+  "student_id": 32,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 865,
+  "student_id": 32,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 866,
+  "student_id": 32,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 867,
+  "student_id": 33,
+  "date": "2026-09-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 868,
+  "student_id": 33,
+  "date": "2026-09-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 869,
+  "student_id": 33,
+  "date": "2026-09-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 870,
+  "student_id": 33,
+  "date": "2026-09-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 871,
+  "student_id": 33,
+  "date": "2026-09-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 872,
+  "student_id": 33,
+  "date": "2026-09-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 873,
+  "student_id": 33,
+  "date": "2026-09-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 874,
+  "student_id": 33,
+  "date": "2026-09-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 875,
+  "student_id": 33,
+  "date": "2026-09-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 876,
+  "student_id": 33,
+  "date": "2026-09-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 877,
+  "student_id": 33,
+  "date": "2026-09-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 878,
+  "student_id": 33,
+  "date": "2026-09-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 879,
+  "student_id": 33,
+  "date": "2026-09-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 880,
+  "student_id": 33,
+  "date": "2026-10-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 881,
+  "student_id": 33,
+  "date": "2026-10-05",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 882,
+  "student_id": 33,
+  "date": "2026-10-07",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 883,
+  "student_id": 33,
+  "date": "2026-10-09",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 884,
+  "student_id": 33,
+  "date": "2026-10-12",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 885,
+  "student_id": 33,
+  "date": "2026-10-14",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 886,
+  "student_id": 33,
+  "date": "2026-10-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 887,
+  "student_id": 33,
+  "date": "2026-10-19",
+  "status": "absent",
+  "note": "Хворіє, мама попередила"
+ },
+ {
+  "id": 888,
+  "student_id": 33,
+  "date": "2026-10-21",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 889,
+  "student_id": 33,
+  "date": "2026-10-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 890,
+  "student_id": 33,
+  "date": "2026-10-26",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 891,
+  "student_id": 33,
+  "date": "2026-10-28",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 892,
+  "student_id": 33,
+  "date": "2026-10-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 893,
+  "student_id": 33,
+  "date": "2026-11-02",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 894,
+  "student_id": 33,
+  "date": "2026-11-04",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 895,
+  "student_id": 33,
+  "date": "2026-11-06",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 896,
+  "student_id": 33,
+  "date": "2026-11-09",
+  "status": "present",
+  "note": "Перший спаринг — тримався впевнено."
+ },
+ {
+  "id": 897,
+  "student_id": 33,
+  "date": "2026-11-11",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 898,
+  "student_id": 33,
+  "date": "2026-11-13",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 899,
+  "student_id": 33,
+  "date": "2026-11-16",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 900,
+  "student_id": 33,
+  "date": "2026-11-18",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 901,
+  "student_id": 33,
+  "date": "2026-11-20",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 902,
+  "student_id": 33,
+  "date": "2026-11-23",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 903,
+  "student_id": 33,
+  "date": "2026-11-25",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 904,
+  "student_id": 33,
+  "date": "2026-11-27",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 905,
+  "student_id": 33,
+  "date": "2026-11-30",
+  "status": "present",
+  "note": ""
+ },
+ {
+  "id": 906,
+  "student_id": 33,
+  "date": "2026-12-02",
+  "status": "present",
+  "note": ""
+ }
+]

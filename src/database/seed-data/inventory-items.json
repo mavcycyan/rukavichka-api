@@ -1,0 +1,749 @@
+[
+ {
+  "id": 1,
+  "category_id": 1,
+  "name": "Рукавички 8 oz",
+  "number": "РД-001",
+  "manufacturer": "Green Hill",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 2,
+  "category_id": 1,
+  "name": "Рукавички 6 oz",
+  "number": "РД-002",
+  "manufacturer": "Green Hill",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 3,
+  "category_id": 1,
+  "name": "Рукавички 6 oz",
+  "number": "РД-003",
+  "manufacturer": "Everlast",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 4,
+  "category_id": 1,
+  "name": "Рукавички 8 oz",
+  "number": "РД-004",
+  "manufacturer": "Venum",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 5,
+  "category_id": 1,
+  "name": "Рукавички 8 oz",
+  "number": "РД-005",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 6,
+  "category_id": 1,
+  "name": "Рукавички 6 oz",
+  "number": "РД-006",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 7,
+  "category_id": 1,
+  "name": "Рукавички 8 oz",
+  "number": "РД-007",
+  "manufacturer": "Venum",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 8,
+  "category_id": 1,
+  "name": "Рукавички 6 oz",
+  "number": "РД-008",
+  "manufacturer": "Green Hill",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 9,
+  "category_id": 1,
+  "name": "Рукавички 8 oz",
+  "number": "РД-009",
+  "manufacturer": "Green Hill",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 10,
+  "category_id": 1,
+  "name": "Рукавички 6 oz",
+  "number": "РД-010",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 11,
+  "category_id": 1,
+  "name": "Рукавички 8 oz",
+  "number": "РД-011",
+  "manufacturer": "Everlast",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 12,
+  "category_id": 1,
+  "name": "Рукавички 6 oz",
+  "number": "РД-012",
+  "manufacturer": "Venum",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 13,
+  "category_id": 2,
+  "name": "Рукавички 12 oz",
+  "number": "РВ-001",
+  "manufacturer": "Title",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 14,
+  "category_id": 2,
+  "name": "Рукавички 12 oz",
+  "number": "РВ-002",
+  "manufacturer": "Adidas",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 15,
+  "category_id": 2,
+  "name": "Рукавички 16 oz",
+  "number": "РВ-003",
+  "manufacturer": "Venum",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 16,
+  "category_id": 2,
+  "name": "Рукавички 14 oz",
+  "number": "РВ-004",
+  "manufacturer": "Adidas",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 17,
+  "category_id": 2,
+  "name": "Рукавички 12 oz",
+  "number": "РВ-005",
+  "manufacturer": "Adidas",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 18,
+  "category_id": 2,
+  "name": "Рукавички 14 oz",
+  "number": "РВ-006",
+  "manufacturer": "Venum",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 19,
+  "category_id": 2,
+  "name": "Рукавички 14 oz",
+  "number": "РВ-007",
+  "manufacturer": "Venum",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 20,
+  "category_id": 2,
+  "name": "Рукавички 16 oz",
+  "number": "РВ-008",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 21,
+  "category_id": 2,
+  "name": "Рукавички 14 oz",
+  "number": "РВ-009",
+  "manufacturer": "Venum",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 22,
+  "category_id": 2,
+  "name": "Рукавички 16 oz",
+  "number": "РВ-010",
+  "manufacturer": "Adidas",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 23,
+  "category_id": 2,
+  "name": "Рукавички 14 oz",
+  "number": "РВ-011",
+  "manufacturer": "Title",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 24,
+  "category_id": 2,
+  "name": "Рукавички 14 oz",
+  "number": "РВ-012",
+  "manufacturer": "Venum",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 25,
+  "category_id": 2,
+  "name": "Рукавички 16 oz",
+  "number": "РВ-013",
+  "manufacturer": "Title",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 26,
+  "category_id": 2,
+  "name": "Рукавички 14 oz",
+  "number": "РВ-014",
+  "manufacturer": "Venum",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 27,
+  "category_id": 2,
+  "name": "Рукавички 12 oz",
+  "number": "РВ-015",
+  "manufacturer": "Everlast",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 28,
+  "category_id": 2,
+  "name": "Рукавички 14 oz",
+  "number": "РВ-016",
+  "manufacturer": "Everlast",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 29,
+  "category_id": 3,
+  "name": "Груша 40 см",
+  "number": "ГД-001",
+  "manufacturer": "Green Hill",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 30,
+  "category_id": 3,
+  "name": "Груша 60 см",
+  "number": "ГД-002",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 31,
+  "category_id": 3,
+  "name": "Груша 40 см",
+  "number": "ГД-003",
+  "manufacturer": "Green Hill",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 32,
+  "category_id": 3,
+  "name": "Груша 60 см",
+  "number": "ГД-004",
+  "manufacturer": "PowerPlay",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 33,
+  "category_id": 3,
+  "name": "Груша 60 см",
+  "number": "ГД-005",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 34,
+  "category_id": 3,
+  "name": "Груша 40 см",
+  "number": "ГД-006",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 35,
+  "category_id": 3,
+  "name": "Груша 60 см",
+  "number": "ГД-007",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 36,
+  "category_id": 3,
+  "name": "Груша 40 см",
+  "number": "ГД-008",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 37,
+  "category_id": 4,
+  "name": "Мішок 150 см",
+  "number": "МШ-001",
+  "manufacturer": "Title",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 38,
+  "category_id": 4,
+  "name": "Мішок 120 см",
+  "number": "МШ-002",
+  "manufacturer": "Everlast",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 39,
+  "category_id": 4,
+  "name": "Мішок 180 см",
+  "number": "МШ-003",
+  "manufacturer": "Everlast",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 40,
+  "category_id": 4,
+  "name": "Мішок 150 см",
+  "number": "МШ-004",
+  "manufacturer": "Title",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 41,
+  "category_id": 4,
+  "name": "Мішок 120 см",
+  "number": "МШ-005",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 42,
+  "category_id": 4,
+  "name": "Мішок 120 см",
+  "number": "МШ-006",
+  "manufacturer": "Title",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 43,
+  "category_id": 5,
+  "name": "Шолом з бампером",
+  "number": "ШЛ-001",
+  "manufacturer": "Green Hill",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 44,
+  "category_id": 5,
+  "name": "Шолом відкритий",
+  "number": "ШЛ-002",
+  "manufacturer": "Green Hill",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 45,
+  "category_id": 5,
+  "name": "Шолом відкритий",
+  "number": "ШЛ-003",
+  "manufacturer": "Green Hill",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 46,
+  "category_id": 5,
+  "name": "Шолом відкритий",
+  "number": "ШЛ-004",
+  "manufacturer": "Green Hill",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 47,
+  "category_id": 5,
+  "name": "Шолом з бампером",
+  "number": "ШЛ-005",
+  "manufacturer": "Green Hill",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 48,
+  "category_id": 5,
+  "name": "Шолом відкритий",
+  "number": "ШЛ-006",
+  "manufacturer": "Green Hill",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 49,
+  "category_id": 5,
+  "name": "Шолом з бампером",
+  "number": "ШЛ-007",
+  "manufacturer": "Adidas",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 50,
+  "category_id": 5,
+  "name": "Шолом з бампером",
+  "number": "ШЛ-008",
+  "manufacturer": "Green Hill",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 51,
+  "category_id": 5,
+  "name": "Шолом відкритий",
+  "number": "ШЛ-009",
+  "manufacturer": "Green Hill",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 52,
+  "category_id": 5,
+  "name": "Шолом з бампером",
+  "number": "ШЛ-010",
+  "manufacturer": "Green Hill",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 53,
+  "category_id": 6,
+  "name": "Лапи прямі",
+  "number": "ЛП-001",
+  "manufacturer": "Title",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 54,
+  "category_id": 6,
+  "name": "Лапи вигнуті",
+  "number": "ЛП-002",
+  "manufacturer": "Venum",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 55,
+  "category_id": 6,
+  "name": "Лапи вигнуті",
+  "number": "ЛП-003",
+  "manufacturer": "Title",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 56,
+  "category_id": 6,
+  "name": "Лапи вигнуті",
+  "number": "ЛП-004",
+  "manufacturer": "Title",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 57,
+  "category_id": 6,
+  "name": "Лапи вигнуті",
+  "number": "ЛП-005",
+  "manufacturer": "Title",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 58,
+  "category_id": 6,
+  "name": "Лапи прямі",
+  "number": "ЛП-006",
+  "manufacturer": "Title",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 59,
+  "category_id": 7,
+  "name": "Скакалка з обтяженням",
+  "number": "СК-001",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 60,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-002",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 61,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-003",
+  "manufacturer": "Everlast",
+  "condition": "replace",
+  "note": ""
+ },
+ {
+  "id": 62,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-004",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 63,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-005",
+  "manufacturer": "PowerPlay",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 64,
+  "category_id": 7,
+  "name": "Скакалка з обтяженням",
+  "number": "СК-006",
+  "manufacturer": "PowerPlay",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 65,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-007",
+  "manufacturer": "Everlast",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 66,
+  "category_id": 7,
+  "name": "Скакалка з обтяженням",
+  "number": "СК-008",
+  "manufacturer": "Everlast",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 67,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-009",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 68,
+  "category_id": 7,
+  "name": "Скакалка з обтяженням",
+  "number": "СК-010",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 69,
+  "category_id": 7,
+  "name": "Скакалка з обтяженням",
+  "number": "СК-011",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 70,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-012",
+  "manufacturer": "PowerPlay",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 71,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-013",
+  "manufacturer": "PowerPlay",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 72,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-014",
+  "manufacturer": "Everlast",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 73,
+  "category_id": 7,
+  "name": "Скакалка швидкісна",
+  "number": "СК-015",
+  "manufacturer": "Everlast",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 74,
+  "category_id": 8,
+  "name": "Капа двостороння",
+  "number": "КП-001",
+  "manufacturer": "Opro",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 75,
+  "category_id": 8,
+  "name": "Капа одностороння",
+  "number": "КП-002",
+  "manufacturer": "Opro",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 76,
+  "category_id": 8,
+  "name": "Капа одностороння",
+  "number": "КП-003",
+  "manufacturer": "Shock Doctor",
+  "condition": "service",
+  "note": ""
+ },
+ {
+  "id": 77,
+  "category_id": 8,
+  "name": "Капа двостороння",
+  "number": "КП-004",
+  "manufacturer": "Opro",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 78,
+  "category_id": 8,
+  "name": "Капа двостороння",
+  "number": "КП-005",
+  "manufacturer": "Shock Doctor",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 79,
+  "category_id": 8,
+  "name": "Капа двостороння",
+  "number": "КП-006",
+  "manufacturer": "Shock Doctor",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 80,
+  "category_id": 8,
+  "name": "Капа одностороння",
+  "number": "КП-007",
+  "manufacturer": "Opro",
+  "condition": "good",
+  "note": ""
+ },
+ {
+  "id": 81,
+  "category_id": 8,
+  "name": "Капа одностороння",
+  "number": "КП-008",
+  "manufacturer": "Shock Doctor",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 82,
+  "category_id": 8,
+  "name": "Капа одностороння",
+  "number": "КП-009",
+  "manufacturer": "Shock Doctor",
+  "condition": "new",
+  "note": ""
+ },
+ {
+  "id": 83,
+  "category_id": 8,
+  "name": "Капа одностороння",
+  "number": "КП-010",
+  "manufacturer": "Shock Doctor",
+  "condition": "service",
+  "note": ""
+ }
+]
