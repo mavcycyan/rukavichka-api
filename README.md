@@ -22,6 +22,9 @@ A change of a model needs a new migration: a file named by date, `2027-01-15-01-
 
 `pnpm seed` fills a new database with the demo data of the front end (`src/database/seed-data/`), before the first start of the app.
 Accounts: `admin/admin123`, `director/director123`, `trainer1/trainer123`, `trainer2/trainer123`, `buh/buh123`, `student/student123`. It refuses a database with users and never runs in production.
+Dates move to today: payments, salaries and start dates by whole months, attendance and absences by whole weeks.
+
+`DEMO_RESET=true` is only for the public demo: once a day (Kyiv time) **all data is deleted** and replaced with the demo data. The check runs at the start and every 10 minutes, the day of the last reset is in the table `demo_reset`. Never set it for a real club.
 
 ## Structure
 
