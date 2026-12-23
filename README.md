@@ -2,6 +2,8 @@
 
 REST API: NestJS 12 (ESM), PostgreSQL, Sequelize, Swagger. Node.js 22+ (`nvm use`).
 
+**Live demo:** https://rukavichka.onrender.com, Swagger: https://rukavichka-api.onrender.com/api/docs. The free plan sleeps when idle, so the first request can take about a minute.
+
 ```bash
 pnpm install
 cp .development.example.env .development.env   # fill in the database and PRIVATE_KEY
