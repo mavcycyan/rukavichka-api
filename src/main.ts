@@ -11,18 +11,16 @@ async function start() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule);
   setupApp(app);
 
-  if (NODE_ENV !== 'production') {
-    const config = new DocumentBuilder()
-      .setTitle('Рукавичка API')
-      .setVersion('1.0.0')
-      .addBearerAuth()
-      .build();
-    SwaggerModule.setup(
-      '/api/docs',
-      app,
-      SwaggerModule.createDocument(app, config),
-    );
-  }
+  const config = new DocumentBuilder()
+    .setTitle('Рукавичка API')
+    .setVersion('1.0.0')
+    .addBearerAuth()
+    .build();
+  SwaggerModule.setup(
+    '/api/docs',
+    app,
+    SwaggerModule.createDocument(app, config),
+  );
 
   const port = app.get(ConfigService).get<string>('PORT') ?? 5000;
   await app.listen(port);
