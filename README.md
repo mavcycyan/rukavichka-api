@@ -1,4 +1,4 @@
-# Рукавичка API
+# Rukavichka API
 
 REST API: NestJS 12 (ESM), PostgreSQL, Sequelize, Swagger. Node.js 22+ (`nvm use`).
 
